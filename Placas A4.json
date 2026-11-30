@@ -34198,5 +34198,69 @@
     "produto": "Cupim Kg",
     "preco": "39,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Melancia Kg",
+    "preco": "2,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Abacaxi Un",
+    "preco": "3,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Maca Nacional Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Manga Tommy Kg",
+    "preco": "3,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Kiwi Kg",
+    "preco": "34,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Limão Taiti Kg",
+    "preco": "8,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "11:26:10",
+    "feito_por": "Eduarda",
+    "produto": "Melão Redinha Rei Kg",
+    "preco": "21,98",
+    "validade_oferta_ate": ""
   }
 ]
