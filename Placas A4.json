@@ -34262,5 +34262,29 @@
     "produto": "Melão Redinha Rei Kg",
     "preco": "21,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "14:22:33",
+    "feito_por": "Eduarda",
+    "produto": "Limao Taiti Kg",
+    "preco": "8,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "14:22:33",
+    "feito_por": "Eduarda",
+    "produto": "Manga Tommy Kg",
+    "preco": "3,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-11-30",
+    "horario": "14:22:33",
+    "feito_por": "Eduarda",
+    "produto": "Batata Doce Roxa Vitoria Kg",
+    "preco": "6,98",
+    "validade_oferta_ate": ""
   }
 ]
