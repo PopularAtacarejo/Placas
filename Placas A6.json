@@ -56998,5 +56998,21 @@
     "produto": "Requeijao Vigor Cremoso Trad 200g",
     "preco": "7,98",
     "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:42:12",
+    "feito_por": "Eduarda",
+    "produto": "Cerveja Skol One Way Ln Retornavel 300ml",
+    "preco": "3,48",
+    "validade_oferta_ate": "13/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:42:12",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Original Vd Retornavel 300ml",
+    "preco": "3,58",
+    "validade_oferta_ate": "13/12/2026"
   }
 ]
