@@ -29982,5 +29982,45 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:30:40",
+    "placa": 6,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Hamb. Texas Burger 672 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "06/12/2026",
+        "codigo_barras": "7894904002450",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Mort Frango Perdigao Kg",
+        "preco": "10,98",
+        "unidade": "Kg",
+        "validade_oferta": "06/12/2026"
+      },
+      {
+        "posicao": "3",
+        "descricao": "Mort Copacol s/toucinho 1 kg",
+        "preco": "12,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/12/2026",
+        "codigo_barras": "7891527044874",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Mortadela Mista Kitut Kg",
+        "preco": "9,98",
+        "unidade": "Kg",
+        "validade_oferta": "08/12/2026"
+      }
+    ]
   }
 ]
