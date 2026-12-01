@@ -29850,5 +29850,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:26:36",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Yakisoba Seara 500 g",
+        "preco": "14,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/12/2026",
+        "codigo_barras": "7894904575862",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Hamb Hot Pocket x Picanha Sadia 145 g",
+        "preco": "7,48",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7893000043213",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Pizza Frango Delicia Mineira 400 g",
+        "preco": "9,99",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7898311230031",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Empanado Perdigao Fgo Rech Qjo/Pres 100 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/12/2026",
+        "codigo_barras": "7891515474133",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
