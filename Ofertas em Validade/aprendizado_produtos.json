@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-11-28T11:35:49",
+  "atualizado_em": "2026-12-01T16:19:39",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -9292,7 +9292,8 @@
     "yakisoba seara | massa:500g": {
       "descricao": "Yakisoba Seara 500 g",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "7894904575862",
+      "hits": 3,
       "aliases": [
         "yakisoba seara 500 g",
         "yakisoba seara 500g",
@@ -9303,7 +9304,7 @@
         "massa:500g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-30T09:23:43"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "ling bov costela cg maturatta | massa:300g": {
       "descricao": "Ling Bov Costela Cg Maturatta 300 g",
@@ -9324,7 +9325,8 @@
     "bolinho de charque bela coxita | massa:500g": {
       "descricao": "Bolinho De Charque Bela Coxita Pct 500 g",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "6182316882106",
+      "hits": 3,
       "aliases": [
         "bolinho de charque bela coxita pct 500 g",
         "bolinho de charque bela coxita pct 500g",
@@ -9335,7 +9337,7 @@
         "massa:500g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-30T09:23:43"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "requeijao crem light davaca | massa:200g": {
       "descricao": "Requeijão Crem Light Davaca 200 g",
@@ -9872,7 +9874,8 @@
     "bolinho de bacalhau bela coxita | massa:500g": {
       "descricao": "Bolinho De Bacalhau Bela Coxita Pct 500 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "6182316878932",
+      "hits": 2,
       "aliases": [
         "bolinho de bacalhau bela coxita pct 500 g",
         "bolinho de bacalhau bela coxita pct 500g",
@@ -9883,7 +9886,7 @@
         "massa:500g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-16T08:10:58"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "mac echeese com bacon seara | massa:300g": {
       "descricao": "Mac Echeese Com Bacon Seara 300 g",
@@ -13992,7 +13995,7 @@
       "descricao": "Linguiça Tipo Calabresa Defumada Perdigao 1 kg",
       "unidade": "Unid.",
       "codigo_barras": "7891515518516",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "linguica tipo calabresa defumada perdigao 1 kg",
         "linguica tipo calabresa defumada perdigao 1kg",
@@ -14005,7 +14008,7 @@
         "massa:1000g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-31T18:24:26"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "marg delicia chef ervas arom | massa:500g": {
       "descricao": "Massa De Pastel Fam. Pasticrem 500 g",
@@ -14454,7 +14457,7 @@
       "descricao": "Iog Batavo Pedacos Morango 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7891097000607",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "iog batavo pedacos morango 100 g",
         "iog batavo pedacos morango 100g",
@@ -14465,7 +14468,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-08T16:14:30"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "iog grego vigor flocos chocolate | massa:90g": {
       "descricao": "Iog Grego Vigor Flocos Chocolate 90 g",
@@ -14522,7 +14525,7 @@
       "descricao": "Iog Pense Zero Batido 1150 g",
       "unidade": "Unid.",
       "codigo_barras": "7891097103650",
-      "hits": 1,
+      "hits": 3,
       "aliases": [
         "iog pense zero batido 1150 g",
         "iog pense zero batido 1150g",
@@ -14533,13 +14536,13 @@
         "massa:1150g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-15T14:34:18"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "iog batavo grego flocos | massa:450g": {
       "descricao": "Iog Batavo Grego Flocos 450 g",
       "unidade": "Unid.",
       "codigo_barras": "7891097104770",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "iog batavo grego flocos 450 g",
         "iog batavo grego flocos 450g",
@@ -14550,7 +14553,7 @@
         "massa:450g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-15T14:34:18"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "iog batavo bob esponja pouch vitam | massa:100g": {
       "descricao": "Iog Batavo Bob Esponja Pouch Vitam. 100 g",
@@ -15016,7 +15019,7 @@
       "descricao": "Bolinho Bela Coxita Pizza 500 g",
       "unidade": "Unid.",
       "codigo_barras": "6182316879090",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bolinho bela coxita 500g pizza",
         "bolinho bela coxita pizza 500 g",
@@ -15027,7 +15030,7 @@
         "massa:500g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-25T09:02:32"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "bolinho bela coxita queijo | massa:500g": {
       "descricao": "Bolinho Bela Coxita Queijo 500 g",
@@ -18622,7 +18625,7 @@
       "descricao": "Hamb Seara Bovino 672 g",
       "unidade": "Unid.",
       "codigo_barras": "7894904575350",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "hamb seara bovino 672 g",
         "hamb seara bovino 672g",
@@ -18633,7 +18636,7 @@
         "massa:672g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-27T16:25:03"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "morangos congelados canaa frutas nobre | massa:1020g": {
       "descricao": "Morangos Congelados Canaa Frutas Nobre 1,02 kg",
@@ -18792,7 +18795,7 @@
       "descricao": "Pão De Alho Massa Fest Trad 400 g",
       "unidade": "Unid.",
       "codigo_barras": "7898928718458",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "pao de alho massa fest trad 400 g",
         "pao de alho massa fest trad 400g",
@@ -18803,7 +18806,7 @@
         "massa:400g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-28T17:07:48"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "requeijao itambe light cp | massa:220g": {
       "descricao": "Requeijão Itambe Light Cp 220 g",
@@ -22392,7 +22395,7 @@
       "descricao": "Pão De Alho Massa Fest Bacon 400 g",
       "unidade": "Unid.",
       "codigo_barras": "7898928718717",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "pao de alho massa fest bacon 400 g",
         "pao de alho massa fest bacon 400g",
@@ -22403,7 +22406,7 @@
         "massa:400g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-28T15:51:17"
+      "atualizado_em": "2026-12-01T16:19:39"
     },
     "pao de alho picante so minas | massa:400g": {
       "descricao": "Pão De Alho Picante So Minas 400 g",
@@ -23600,6 +23603,229 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-11-28T11:35:49"
+    },
+    "manteiga tablete president c/sal | massa:200g": {
+      "descricao": "Manteiga Tablete President c/sal 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "3228020355741",
+      "hits": 1,
+      "aliases": [
+        "manteiga tablete president c sal 200 g",
+        "manteiga tablete president c sal 200g",
+        "manteiga tablete president c/sal | massa:200g"
+      ],
+      "descricao_base": "manteiga tablete president c/sal",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "queijo gouda president | massa:130g": {
+      "descricao": "Queijo Gouda President 130 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891097107184",
+      "hits": 1,
+      "aliases": [
+        "queijo gouda president 130 g",
+        "queijo gouda president 130g",
+        "queijo gouda president | massa:130g"
+      ],
+      "descricao_base": "queijo gouda president",
+      "medidas": [
+        "massa:130g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "hamb hot hit seara bacon cheddar | massa:145g": {
+      "descricao": "Hamb Hot Hit Seara Bacon Cheddar 145 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7894904215942",
+      "hits": 1,
+      "aliases": [
+        "hamb hot hit seara bacon cheddar 145 g",
+        "hamb hot hit seara bacon cheddar 145g",
+        "hamb hot hit seara bacon cheddar | massa:145g"
+      ],
+      "descricao_base": "hamb hot hit seara bacon cheddar",
+      "medidas": [
+        "massa:145g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "pizza mussarela delicia mineira | massa:400g": {
+      "descricao": "Pizza Muçarela Delicia Mineira 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898311230048",
+      "hits": 1,
+      "aliases": [
+        "pizza mucarela delicia mineira 400 g",
+        "pizza mucarela delicia mineira | massa:400g",
+        "pizza mussarela delicia mineira 400g",
+        "pizza mussarela delicia mineira | massa:400g"
+      ],
+      "descricao_base": "pizza mucarela delicia mineira",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "hamb hot pocket x picanha sadia | massa:145g": {
+      "descricao": "Hamb Hot Pocket x Picanha Sadia 145 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7893000043213",
+      "hits": 1,
+      "aliases": [
+        "hamb hot pocket x picanha sadia 145 g",
+        "hamb hot pocket x picanha sadia 145g",
+        "hamb hot pocket x picanha sadia | massa:145g"
+      ],
+      "descricao_base": "hamb hot pocket x picanha sadia",
+      "medidas": [
+        "massa:145g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "pizza frango delicia mineira | massa:400g": {
+      "descricao": "Pizza Frango Delicia Mineira 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898311230031",
+      "hits": 1,
+      "aliases": [
+        "pizza frango delicia mineira 400 g",
+        "pizza frango delicia mineira 400g",
+        "pizza frango delicia mineira | massa:400g"
+      ],
+      "descricao_base": "pizza frango delicia mineira",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "empanado perdigao fgo rech qjo/pres | massa:100g": {
+      "descricao": "Empanado Perdigao Fgo Rech Qjo/Pres 100 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891515474133",
+      "hits": 1,
+      "aliases": [
+        "empanado perdigao fgo rech qjo pres 100 g",
+        "empanado perdigao fgo rech qjo pres 100g",
+        "empanado perdigao fgo rech qjo/pres | massa:100g"
+      ],
+      "descricao_base": "empanado perdigao fgo rech qjo/pres",
+      "medidas": [
+        "massa:100g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "mini pizza brotinho calabre | contagem:2un | massa:280g": {
+      "descricao": "Mini Pizza Brotinho c/2 un Calabre. 280 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7899966681926",
+      "hits": 1,
+      "aliases": [
+        "mini pizza brotinho c 2 un calabre 280 g",
+        "mini pizza brotinho c 2un calabre 280g",
+        "mini pizza brotinho calabre | contagem:2un | massa:280g"
+      ],
+      "descricao_base": "mini pizza brotinho calabre",
+      "medidas": [
+        "contagem:2un",
+        "massa:280g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "hamb hot hit x picanha seara | massa:145g": {
+      "descricao": "Hamb Hot Hit X-Picanha Seara 145 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7894904678280",
+      "hits": 1,
+      "aliases": [
+        "hamb hot hit x picanha seara 145 g",
+        "hamb hot hit x picanha seara 145g",
+        "hamb hot hit x picanha seara | massa:145g"
+      ],
+      "descricao_base": "hamb hot hit x picanha seara",
+      "medidas": [
+        "massa:145g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "hamb texas burger | massa:672g": {
+      "descricao": "Hamb. Texas Burger 672 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7894904002450",
+      "hits": 1,
+      "aliases": [
+        "hamb texas burger 672 g",
+        "hamb texas burger 672g",
+        "hamb texas burger | massa:672g"
+      ],
+      "descricao_base": "hamb texas burger",
+      "medidas": [
+        "massa:672g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "mort copacol s/toucinho | massa:1000g": {
+      "descricao": "Mort Copacol s/toucinho 1 kg",
+      "unidade": "Unid.",
+      "codigo_barras": "7891527044874",
+      "hits": 1,
+      "aliases": [
+        "mort copacol s toucinho 1 kg",
+        "mort copacol s toucinho 1kg",
+        "mort copacol s/toucinho | massa:1000g"
+      ],
+      "descricao_base": "mort copacol s/toucinho",
+      "medidas": [
+        "massa:1000g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "pao de alho massa fest pimenta | massa:400g": {
+      "descricao": "Pão De Alho Massa Fest Pimenta 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898928718632",
+      "hits": 1,
+      "aliases": [
+        "pao de alho massa fest pimenta 400 g",
+        "pao de alho massa fest pimenta 400g",
+        "pao de alho massa fest pimenta | massa:400g"
+      ],
+      "descricao_base": "pao de alho massa fest pimenta",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "ling cuiabana seara gourmet | massa:500g": {
+      "descricao": "Ling Cuiabana Seara Gourmet 500 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7894904098293",
+      "hits": 1,
+      "aliases": [
+        "ling cuiabana seara gourmet 500 g",
+        "ling cuiabana seara gourmet 500g",
+        "ling cuiabana seara gourmet | massa:500g"
+      ],
+      "descricao_base": "ling cuiabana seara gourmet",
+      "medidas": [
+        "massa:500g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-01T16:19:39"
     }
   }
 }
