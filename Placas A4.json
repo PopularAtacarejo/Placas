@@ -34350,5 +34350,53 @@
     "produto": "Sand Ipanema Classica Masc Grf/Vm N39/40",
     "preco": "12,48",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "CARNE DE SOL",
+    "preco": "44,98",
+    "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "ACEM C/ OSSO",
+    "preco": "24,98",
+    "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "CHAMBARIL",
+    "preco": "20,98",
+    "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "Coxa Frango Sadia Bjd 1kg",
+    "preco": "15,98",
+    "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "Queijo Coalho São Felix Kg",
+    "preco": "41,98",
+    "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "14:20:20",
+    "feito_por": "Eduarda",
+    "produto": "Marg Claybom C/Sal 1kg",
+    "preco": "13,48",
+    "validade_oferta_ate": "02/12/2026"
   }
 ]
