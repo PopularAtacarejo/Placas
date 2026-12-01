@@ -29938,5 +29938,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:29:24",
+    "placa": 5,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Hamb Hot Hit X-Picanha Seara 145 g",
+        "preco": "7,48",
+        "unidade": "Unid.",
+        "validade_oferta": "30/12/2026",
+        "codigo_barras": "7894904678280",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Iog Pense Zero Batido 1150 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7891097103650",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Linguiça Tipo Calabresa Defumada Perdigao 1 kg",
+        "preco": "29,98",
+        "unidade": "Unid.",
+        "validade_oferta": "03/12/2026",
+        "codigo_barras": "7891515518516",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Pão De Alho Massa Fest Trad 400 g",
+        "preco": "10,48",
+        "unidade": "Unid.",
+        "validade_oferta": "04/12/2026",
+        "codigo_barras": "7898928718458",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
