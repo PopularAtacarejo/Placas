@@ -29762,5 +29762,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:22:53",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Iog Batavo Grego Flocos 450 g",
+        "preco": "5,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7891097104770",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Iog Pense Zero Batido 1150 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7891097103650",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Iog Batavo Pedacos Morango 100 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/12/2026",
+        "codigo_barras": "7891097000607",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Manteiga Tablete President c/sal 200 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "3228020355741",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
