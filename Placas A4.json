@@ -34326,5 +34326,29 @@
     "produto": "Cha De Fora Kg",
     "preco": "38,98",
     "validade_oferta_ate": "01/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:54:28",
+    "feito_por": "Eduarda",
+    "produto": "Racao Evolute Premi Esp Fl 1kg",
+    "preco": "17,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:54:28",
+    "feito_por": "Eduarda",
+    "produto": "Racao Evolute Premi Esp Ad 1kg",
+    "preco": "17,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:54:28",
+    "feito_por": "Eduarda",
+    "produto": "Sand Ipanema Classica Masc Grf/Vm N39/40",
+    "preco": "12,48",
+    "validade_oferta_ate": ""
   }
 ]
