@@ -56838,5 +56838,85 @@
     "produto": "Iog Copo Coco Parmalat Fit 120g",
     "preco": "3,68",
     "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Nestle Batido Zero 1,150kg",
+    "preco": "16,98",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Nestle Natural Mel Bdj 340g",
+    "preco": "2,98",
+    "validade_oferta_ate": "01/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Petit Chambinho Maca/Banana 320g",
+    "preco": "11,48",
+    "validade_oferta_ate": "01/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Petit Nestle Chambinho Choc Bdj 320g",
+    "preco": "11,48",
+    "validade_oferta_ate": "01/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Petit Nestle Chambinho Mor Bdj 320g",
+    "preco": "11,48",
+    "validade_oferta_ate": "01/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Iog Polpa Nestle Morango Bdj 510g",
+    "preco": "6,98",
+    "validade_oferta_ate": "05/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Leite Ferm Elege Bob Esponja Trad 160g",
+    "preco": "2,45",
+    "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Creme De Ricota Galbani Light 200g",
+    "preco": "5,98",
+    "validade_oferta_ate": "05/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Manteiga Piracanjuba C/Sal Pote 500g",
+    "preco": "14,98",
+    "validade_oferta_ate": "04/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "11:03:05",
+    "feito_por": "Paulo",
+    "produto": "Manteiga Tablete President C/Sal 200g",
+    "preco": "3,98",
+    "validade_oferta_ate": "06/12/2026"
   }
 ]
