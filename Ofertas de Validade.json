@@ -29894,5 +29894,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:27:56",
+    "placa": 4,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Mini Pizza Brotinho c/2 un Calabre. 280 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "14/12/2026",
+        "codigo_barras": "7899966681926",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bolinho De Bacalhau Bela Coxita Pct 500 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "15/12/2026",
+        "codigo_barras": "6182316878932",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bolinho De Charque Bela Coxita Pct 500 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/12/2026",
+        "codigo_barras": "6182316882106",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bolinho Bela Coxita Pizza 500 g",
+        "preco": "12,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/12/2026",
+        "codigo_barras": "6182316879090",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
