@@ -29806,5 +29806,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:25:18",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Queijo Gouda President 130 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7891097107184",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Hamb Seara Bovino 672 g",
+        "preco": "14,98",
+        "unidade": "Unid.",
+        "validade_oferta": "04/12/2026",
+        "codigo_barras": "7894904575350",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Hamb Hot Hit Seara Bacon Cheddar 145 g",
+        "preco": "5,98",
+        "unidade": "Unid.",
+        "validade_oferta": "05/12/2026",
+        "codigo_barras": "7894904215942",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Pizza Muçarela Delicia Mineira 400 g",
+        "preco": "9,99",
+        "unidade": "Unid.",
+        "validade_oferta": "09/12/2026",
+        "codigo_barras": "7898311230048",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
