@@ -34550,5 +34550,21 @@
     "produto": "Queijo Coalho Sao Felix Kg",
     "preco": "37,48",
     "validade_oferta_ate": "02/12/2026"
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "17:31:37",
+    "feito_por": "Jeferson",
+    "produto": "Cerv Corona Cero Sunbrew Ln 330ml",
+    "preco": "6,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-01",
+    "horario": "17:33:47",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Coronita Extra Ln 210ml",
+    "preco": "6,49",
+    "validade_oferta_ate": ""
   }
 ]
