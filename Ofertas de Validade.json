@@ -30022,5 +30022,40 @@
         "validade_oferta": "08/12/2026"
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "01/12/2026",
+    "hora": "16:31:48",
+    "placa": 7,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Pão De Alho Massa Fest Pimenta 400 g",
+        "preco": "11,48",
+        "unidade": "Unid.",
+        "validade_oferta": "09/12/2026",
+        "codigo_barras": "7898928718632",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Ling Cuiabana Seara Gourmet 500 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/12/2026",
+        "codigo_barras": "7894904098293",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Pão De Alho Massa Fest Bacon 400 g",
+        "preco": "11,48",
+        "unidade": "Unid.",
+        "validade_oferta": "15/12/2026",
+        "codigo_barras": "7898928718717",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
