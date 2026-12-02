@@ -41926,5 +41926,53 @@
     "produto": "Batata Lays Rust Sal Marinho 68g",
     "preco": "4,98",
     "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "ACEM C/ OSSO",
+    "preco": "25,98",
+    "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "COXÃO MOLE / CHÃ DE DENTRO",
+    "preco": "43,98",
+    "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "PERNIL SUÍNO",
+    "preco": "21,98",
+    "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "Ling Frango Cong Aurora Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "Salsicha Seara Kg",
+    "preco": "10,98",
+    "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-02",
+    "horario": "16:28:17",
+    "feito_por": "Jeferson",
+    "produto": "Empanado Steak Lar Frango 100g",
+    "preco": "1,75",
+    "validade_oferta_ate": "03/12/2026"
   }
 ]
