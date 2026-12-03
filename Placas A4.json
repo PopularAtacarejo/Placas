@@ -34726,5 +34726,21 @@
     "produto": "Cesta Básica",
     "preco": "79,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "15:49:47",
+    "feito_por": "Eduarda",
+    "produto": "Bisc Popular Sete Capas 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "15:49:47",
+    "feito_por": "Eduarda",
+    "produto": "Bisc Popular Sete Capas Ceb/Alho 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
