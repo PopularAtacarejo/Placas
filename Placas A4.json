@@ -34766,5 +34766,37 @@
     "produto": "Melão Espanhol Kg",
     "preco": "4,48",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "17:12:46",
+    "feito_por": "Eduarda",
+    "produto": "CARNE MOÍDA DE SEGUNDA",
+    "preco": "24,48",
+    "validade_oferta_ate": "04/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "17:12:46",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA PONTA DE AGULHA",
+    "preco": "22,98",
+    "validade_oferta_ate": "04/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "17:12:46",
+    "feito_por": "Eduarda",
+    "produto": "FRALDINHA",
+    "preco": "39,98",
+    "validade_oferta_ate": "04/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "17:12:46",
+    "feito_por": "Eduarda",
+    "produto": "Frango De Padaria a Passarinho Seara 1kg",
+    "preco": "15,98",
+    "validade_oferta_ate": "04/12/2026"
   }
 ]
