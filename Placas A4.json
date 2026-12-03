@@ -34670,5 +34670,21 @@
     "produto": "Salsicha Seara Kg",
     "preco": "10,98",
     "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "10:50:00",
+    "feito_por": "Jeferson",
+    "produto": "Bisc Popular Sete Capas 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "10:50:00",
+    "feito_por": "Jeferson",
+    "produto": "Bisc Popular Sete Capas Ceb/Alho 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
