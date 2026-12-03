@@ -41974,5 +41974,93 @@
     "produto": "Empanado Steak Lar Frango 100g",
     "preco": "1,75",
     "validade_oferta_ate": "03/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "10:50:00",
+    "feito_por": "Jeferson",
+    "produto": "Bisc Popular Sete Capas 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "10:50:00",
+    "feito_por": "Jeferson",
+    "produto": "Bisc Popular Sete Capas Ceb/Alho 250g",
+    "preco": "5,85",
+    "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:14:29",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Original Lata 350ml C/12 Multipack",
+    "preco": "55,08",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:14:29",
+    "feito_por": "Eduarda",
+    "produto": "Budweiser Lt 473ml c 12 Multipack",
+    "preco": "61,08",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:14:29",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Brahma Choop 473ml C/12 Multipack",
+    "preco": "57,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:14:29",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Corona Extra Ln 330ml",
+    "preco": "7,99",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:57:03",
+    "feito_por": "Eduarda",
+    "produto": "Cesta Básica",
+    "preco": "79,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:57:03",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Original Lata 350ml C/12 Multipack",
+    "preco": "55,08",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:57:03",
+    "feito_por": "Eduarda",
+    "produto": "Budweiser Lt 473ml c 12 Multipack",
+    "preco": "61,08",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:57:03",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Brahma Choop 473ml C/12 Multipack",
+    "preco": "57,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-03",
+    "horario": "14:57:03",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Corona Extra Ln 330ml",
+    "preco": "7,99",
+    "validade_oferta_ate": ""
   }
 ]
