@@ -57894,5 +57894,21 @@
     "produto": "Salame Italiano Seara 100g",
     "preco": "9,98",
     "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "11:49:04",
+    "feito_por": "Paulo",
+    "produto": "Req Crem Pimenta Biq Catupiry 180g",
+    "preco": "8,48",
+    "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "11:49:04",
+    "feito_por": "Paulo",
+    "produto": "Manteiga Tablete President C/Sal 200g",
+    "preco": "2,98",
+    "validade_oferta_ate": "11/12/2026"
   }
 ]
