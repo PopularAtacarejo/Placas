@@ -34870,5 +34870,45 @@
     "produto": "Maca Nacional Kg",
     "preco": "15,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "19:46:49",
+    "feito_por": "Eduarda",
+    "produto": "Presunto Cozido Cogran Fat Kg",
+    "preco": "22,98",
+    "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "19:46:49",
+    "feito_por": "Eduarda",
+    "produto": "Queijo Mussarela Capelinha Fat Kg",
+    "preco": "44,98",
+    "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "19:46:49",
+    "feito_por": "Eduarda",
+    "produto": "Queijo Do Reino Lata Tirolez Kg",
+    "preco": "109,98",
+    "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "19:46:49",
+    "feito_por": "Eduarda",
+    "produto": "Marg Deline Cremosa 3kg",
+    "preco": "25,98",
+    "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "19:46:49",
+    "feito_por": "Eduarda",
+    "produto": "Ling Calab Grossa Cogran Kg",
+    "preco": "22,98",
+    "validade_oferta_ate": "06/12/2026"
   }
 ]
