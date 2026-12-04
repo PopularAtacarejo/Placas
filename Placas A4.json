@@ -34854,5 +34854,21 @@
     "produto": "CONTRA FILÉ",
     "preco": "48,48",
     "validade_oferta_ate": "05/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "16:41:53",
+    "feito_por": "Eduarda",
+    "produto": "Abacaxi Un",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "16:41:53",
+    "feito_por": "Eduarda",
+    "produto": "Maca Nacional Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": ""
   }
 ]
