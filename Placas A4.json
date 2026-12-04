@@ -35078,5 +35078,45 @@
     "produto": "Repolho Verde Kg",
     "preco": "4,48",
     "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "20:51:13",
+    "feito_por": "Eduarda",
+    "produto": "Abacate Kg",
+    "preco": "4,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "20:51:13",
+    "feito_por": "Eduarda",
+    "produto": "Batata Doce Roxa Vitoria Kg",
+    "preco": "3,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "20:51:13",
+    "feito_por": "Eduarda",
+    "produto": "Banana Prata Kg",
+    "preco": "3,75",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "20:51:13",
+    "feito_por": "Eduarda",
+    "produto": "Manga Tommy Kg",
+    "preco": "2,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "20:51:13",
+    "feito_por": "Eduarda",
+    "produto": "Mamao Havai Kg",
+    "preco": "3,98",
+    "validade_oferta_ate": ""
   }
 ]
