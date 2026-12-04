@@ -42150,5 +42150,53 @@
     "produto": "Vinho Quinta do Morgado t Suave 750ml",
     "preco": "14,98",
     "validade_oferta_ate": "04/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "CARNE MOÍDA DE SEGUNDA",
+    "preco": "25,98",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "CHAREUC/OSSO",
+    "preco": "28,98",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "LAGARTO",
+    "preco": "42,98",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "Batata Mccain Pré-Frita 9mm 720g",
+    "preco": "21,48",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "Suco Kapo diversos sabores 200ml",
+    "preco": "1,98",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "15:33:44",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Heineken Ultimate Lt 350ml",
+    "preco": "5,48",
+    "validade_oferta_ate": "07/12/2026"
   }
 ]
