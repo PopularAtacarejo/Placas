@@ -34830,5 +34830,29 @@
     "produto": "Barril Draft Beer Heineken 5l",
     "preco": "119,98",
     "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "16:24:22",
+    "feito_por": "Eduarda",
+    "produto": "Ovo Luna Grande Filmado C/30",
+    "preco": "11,48",
+    "validade_oferta_ate": "05/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "16:24:22",
+    "feito_por": "Eduarda",
+    "produto": "Bisteca Suína Cong. Kg",
+    "preco": "14,48",
+    "validade_oferta_ate": "05/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "16:24:22",
+    "feito_por": "Eduarda",
+    "produto": "CONTRA FILÉ",
+    "preco": "48,48",
+    "validade_oferta_ate": "05/12/2026"
   }
 ]
