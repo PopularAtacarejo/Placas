@@ -57822,5 +57822,61 @@
     "produto": "Salg Pingo Douro Picanha 120g",
     "preco": "4,98",
     "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Iog Danone Nat Integral 160g",
+    "preco": "2,48",
+    "validade_oferta_ate": "07/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Iog Danone Natural Lar/Cen/Mel 160g",
+    "preco": "2,48",
+    "validade_oferta_ate": "08/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Iog Danone Yopro Morango 160g",
+    "preco": "4,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Requeijao Tirolez Pro Colageno 180g",
+    "preco": "4,98",
+    "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Salsicha De Peru Sadia Light 500g",
+    "preco": "9,98",
+    "validade_oferta_ate": "08/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Queijo Prato Zr Lact Sandwichin 144g",
+    "preco": "16,98",
+    "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-04",
+    "horario": "07:59:19",
+    "feito_por": "Paulo",
+    "produto": "Queijo Minas Padrao Batalha Kg",
+    "preco": "68,48",
+    "validade_oferta_ate": "11/12/2026"
   }
 ]
