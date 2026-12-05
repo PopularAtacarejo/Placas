@@ -35182,5 +35182,21 @@
     "produto": "Tamara Com Caroco 200g Doce Mel",
     "preco": "6,98",
     "validade_oferta_ate": "06/12/2026"
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "08:32:46",
+    "feito_por": "Eduarda",
+    "produto": "Amendoim Cozido Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "08:32:46",
+    "feito_por": "Eduarda",
+    "produto": "Abacaxi Un",
+    "preco": "2,98",
+    "validade_oferta_ate": "06/12/2026"
   }
 ]
