@@ -35334,5 +35334,53 @@
     "produto": "Queijo Coalho Sao Felix Kg",
     "preco": "29,98",
     "validade_oferta_ate": "08/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA SUÍNA",
+    "preco": "20,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "COXÃO MOLE / CHÃ DE DENTRO",
+    "preco": "45,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA DO PEITO",
+    "preco": "25,48",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "Filezinho (sassami) Seara Bdj 1kg",
+    "preco": "21,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "Queijo Mussarela Novo Horizonte Fat Kg",
+    "preco": "44,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-07",
+    "horario": "11:30:41",
+    "feito_por": "Eduarda",
+    "produto": "Morango Cong Easychef 1,01kg",
+    "preco": "19,98",
+    "validade_oferta_ate": "09/12/2026"
   }
 ]
