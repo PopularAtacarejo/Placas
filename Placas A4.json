@@ -35406,5 +35406,37 @@
     "produto": "Ovo Luna Grande Filmado C/30",
     "preco": "14,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "10:03:56",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "10:03:56",
+    "feito_por": "Eduarda",
+    "produto": "Maracuja Kg",
+    "preco": "14,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "10:03:56",
+    "feito_por": "Eduarda",
+    "produto": "Batata Doce Roxa Vitoria Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "10:03:56",
+    "feito_por": "Eduarda",
+    "produto": "Uva Vitoria Kg",
+    "preco": "14,98",
+    "validade_oferta_ate": ""
   }
 ]
