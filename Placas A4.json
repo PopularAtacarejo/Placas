@@ -35670,5 +35670,53 @@
     "produto": "Salsicha Seara Kg",
     "preco": "10,98",
     "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "CARNE MOIDA DE SEGUNDA",
+    "preco": "25,98",
+    "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "CHAMBARIL",
+    "preco": "22,48",
+    "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA DA AGULHA",
+    "preco": "27,98",
+    "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "Ling Toscana Frango Lar Kg",
+    "preco": "14,98",
+    "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "File De Peito Frango Pioneiro Bdj 500g",
+    "preco": "11,98",
+    "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "14:48:42",
+    "feito_por": "Eduarda",
+    "produto": "Queijo Coalho Capelinha Kg",
+    "preco": "45,98",
+    "validade_oferta_ate": "11/12/2026"
   }
 ]
