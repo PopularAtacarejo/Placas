@@ -35718,5 +35718,29 @@
     "produto": "Queijo Coalho Capelinha Kg",
     "preco": "45,98",
     "validade_oferta_ate": "11/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "18:08:41",
+    "feito_por": "Eduarda",
+    "produto": "Costela Suina Kg",
+    "preco": "20,48",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "18:08:41",
+    "feito_por": "Eduarda",
+    "produto": "Costela Ponta De Agulha Kg",
+    "preco": "24,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "18:08:41",
+    "feito_por": "Eduarda",
+    "produto": "Cha De Fora Kg",
+    "preco": "41,98",
+    "validade_oferta_ate": "08/12/2026"
   }
 ]
