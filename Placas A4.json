@@ -35630,5 +35630,45 @@
     "produto": "Salsicha Seara Kg",
     "preco": "10,98",
     "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "12:03:42",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA PONTA DE AGULHA",
+    "preco": "24,48",
+    "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "12:03:42",
+    "feito_por": "Eduarda",
+    "produto": "PATINHO",
+    "preco": "44,98",
+    "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "12:03:42",
+    "feito_por": "Eduarda",
+    "produto": "PERNIL SUINO",
+    "preco": "21,98",
+    "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "12:03:42",
+    "feito_por": "Eduarda",
+    "produto": "Ling Fina Defumada Sadia Kg",
+    "preco": "31,98",
+    "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-08",
+    "horario": "12:03:42",
+    "feito_por": "Eduarda",
+    "produto": "Salsicha Seara Kg",
+    "preco": "10,98",
+    "validade_oferta_ate": "10/12/2026"
   }
 ]
