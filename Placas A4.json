@@ -35782,5 +35782,21 @@
     "produto": "Mamao Havai Kg",
     "preco": "3,98",
     "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "11:22:32",
+    "feito_por": "Eduarda",
+    "produto": "Abobora Leite Kg",
+    "preco": "4,48",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "11:22:32",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "1,98",
+    "validade_oferta_ate": "09/12/2026"
   }
 ]
