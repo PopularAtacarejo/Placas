@@ -30189,5 +30189,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:15:31",
+    "placa": 4,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Barril Draft Beer Heineken 5 l",
+        "preco": "89,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/12/2026",
+        "codigo_barras": "8712000025649",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Piraque Newafer Morango 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/12/2026",
+        "codigo_barras": "7896024726667",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Vitarella Maria Baun 350 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "14/12/2026",
+        "codigo_barras": "7896213006365",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc 3 De Maio Salitos Queijo 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/12/2026",
+        "codigo_barras": "7898008910048",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
