@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-01T16:19:39",
+  "atualizado_em": "2026-12-09T14:08:23",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -3834,7 +3834,7 @@
       "descricao": "Bisc Vitarella Delicita Doce Crist 414 g",
       "unidade": "Unid.",
       "codigo_barras": "7896213005771",
-      "hits": 8,
+      "hits": 9,
       "aliases": [
         "bisc maizena marilan fl 300 g",
         "bisc maizena marilan fl | massa:300g",
@@ -3847,7 +3847,7 @@
         "massa:414g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-06T17:31:58"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "bisc maizena marilan chocolate | massa:300g": {
       "descricao": "Bisc Maizena Marilan Chocolate 300 g",
@@ -4053,7 +4053,7 @@
       "descricao": "Bisc Piraque Newafer Morango 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7896024726667",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "bisc piraque newafer morango 100 g",
         "bisc piraque newafer morango 100g",
@@ -4064,7 +4064,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "bisc rech trakinas t limao | massa:126g": {
       "descricao": "Bisc Rech Trakinas T.Limão 126 g",
@@ -4172,7 +4172,8 @@
     "bisc vitarella delicita salg queijo | massa:138g": {
       "descricao": "Bisc Vitarella Delicita Salg Presunto 138 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7896213005009",
+      "hits": 2,
       "aliases": [
         "bisc vitarella delicita salg presunto 138 g",
         "bisc vitarella delicita salg presunto | massa:138g",
@@ -4184,7 +4185,7 @@
         "massa:138g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-06T07:50:09"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "bisc vitarella tortinhas morango | massa:140g": {
       "descricao": "Bisc Treloso Rech Flocos 4 pts 480 g",
@@ -18983,7 +18984,7 @@
       "descricao": "Ling Coz Mista Sadia Defum 215 g",
       "unidade": "Unid.",
       "codigo_barras": "7891515606831",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "ling coz mista sadia defum 215 g",
         "ling coz mista sadia defum 215g",
@@ -18994,7 +18995,7 @@
         "massa:215g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-28T17:07:48"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "manteiga frimesa extra c/sal | massa:200g": {
       "descricao": "Manteiga Frimesa Extra c/sal 200 g",
@@ -22461,7 +22462,7 @@
       "descricao": "Salsichao Copacol 600 g",
       "unidade": "Unid.",
       "codigo_barras": "7891527064391",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "salsichao copacol 600 g",
         "salsichao copacol 600g",
@@ -22472,7 +22473,7 @@
         "massa:600g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-28T15:51:17"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "queijo prato gran reserva president | massa:130g": {
       "descricao": "Queijo Prato Gran Reserva President 130 g",
@@ -23136,7 +23137,7 @@
       "descricao": "Azeitona Vde Vale Fert.c/cebola 130 g",
       "unidade": "Unid.",
       "codigo_barras": "7896272012604",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "azeitona vde vale fert c cebola 130 g",
         "azeitona vde vale fert c cebola 130g",
@@ -23147,7 +23148,7 @@
         "massa:130g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-28T11:35:49"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "tempero sazon meu toque tomate | massa:23g": {
       "descricao": "Tempero Sazon Meu Toque Tomate 23 g",
@@ -23340,7 +23341,7 @@
       "descricao": "Milho Mungunza Tio Vieira 500 g",
       "unidade": "Unid.",
       "codigo_barras": "7898902735556",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "milho mungunza tio vieira 500 g",
         "milho mungunza tio vieira 500g",
@@ -23351,7 +23352,7 @@
         "massa:500g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-28T11:35:49"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "cafe sta clara reserva mogiana | massa:250g": {
       "descricao": "Café Sta Clara Reserva Mogiana 250 g",
@@ -23694,7 +23695,7 @@
       "descricao": "Pizza Frango Delicia Mineira 400 g",
       "unidade": "Unid.",
       "codigo_barras": "7898311230031",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "pizza frango delicia mineira 400 g",
         "pizza frango delicia mineira 400g",
@@ -23705,7 +23706,7 @@
         "massa:400g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-01T16:19:39"
+      "atualizado_em": "2026-12-09T14:08:23"
     },
     "empanado perdigao fgo rech qjo/pres | massa:100g": {
       "descricao": "Empanado Perdigao Fgo Rech Qjo/Pres 100 g",
@@ -23826,6 +23827,363 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-12-01T16:19:39"
+    },
+    "gelatina aptiva frutas verm | massa:12g": {
+      "descricao": "Gelatina Aptiva Frutas Verm 12 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896327513971",
+      "hits": 1,
+      "aliases": [
+        "gelatina aptiva frutas verm 12 g",
+        "gelatina aptiva frutas verm 12g",
+        "gelatina aptiva frutas verm | massa:12g"
+      ],
+      "descricao_base": "gelatina aptiva frutas verm",
+      "medidas": [
+        "massa:12g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "geleia de frutas vermelhas diet b principio | massa:230g": {
+      "descricao": "Geleia De Frutas Vermelhas Diet B.Principio 230 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7897500600150",
+      "hits": 1,
+      "aliases": [
+        "geleia de frutas vermelhas diet b principio 230 g",
+        "geleia de frutas vermelhas diet b principio 230g",
+        "geleia de frutas vermelhas diet b principio | massa:230g"
+      ],
+      "descricao_base": "geleia de frutas vermelhas diet b principio",
+      "medidas": [
+        "massa:230g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "barra cer s braz cappuccino un | massa:25g": {
+      "descricao": "Barra Cer.S.Braz Cappuccino - Un 25 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891091048445",
+      "hits": 1,
+      "aliases": [
+        "barra cer s braz cappuccino 25g un",
+        "barra cer s braz cappuccino un 25 g",
+        "barra cer s braz cappuccino un | massa:25g"
+      ],
+      "descricao_base": "barra cer s braz cappuccino un",
+      "medidas": [
+        "massa:25g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "barra probiotica wheybar amendoin c/caramelo | massa:38g": {
+      "descricao": "Barra Probiotica Wheybar Amendoin c/caramelo 38 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7899941202009",
+      "hits": 1,
+      "aliases": [
+        "barra probiotica wheybar amendoin c caramelo 38 g",
+        "barra probiotica wheybar amendoin c caramelo 38g",
+        "barra probiotica wheybar amendoin c/caramelo | massa:38g"
+      ],
+      "descricao_base": "barra probiotica wheybar amendoin c/caramelo",
+      "medidas": [
+        "massa:38g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "choc barra bold cookies black | massa:60g": {
+      "descricao": "Choc Barra Bold Cookies Black 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898755180343",
+      "hits": 1,
+      "aliases": [
+        "choc barra bold cookies black 60 g",
+        "choc barra bold cookies black 60g",
+        "choc barra bold cookies black | massa:60g"
+      ],
+      "descricao_base": "choc barra bold cookies black",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "bisc 3 de maio salitos salame | massa:100g": {
+      "descricao": "Bisc 3 De Maio Salitos Salame 100 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898008910055",
+      "hits": 1,
+      "aliases": [
+        "bisc 3 de maio salitos salame 100 g",
+        "bisc 3 de maio salitos salame 100g",
+        "bisc 3 de maio salitos salame | massa:100g"
+      ],
+      "descricao_base": "bisc 3 de maio salitos salame",
+      "medidas": [
+        "massa:100g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "beb lactea parmalat wheyfit baunilha | volume:250ml": {
+      "descricao": "Beb Láctea Parmalat Wheyfit Baunilha 250 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891097104329",
+      "hits": 1,
+      "aliases": [
+        "beb lactea parmalat wheyfit baunilha 250 ml",
+        "beb lactea parmalat wheyfit baunilha 250ml",
+        "beb lactea parmalat wheyfit baunilha | volume:250ml"
+      ],
+      "descricao_base": "beb lactea parmalat wheyfit baunilha",
+      "medidas": [
+        "volume:250ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "alim almond prot mang/mar | massa:15g | volume:250ml": {
+      "descricao": "Alim Almond Prot Mang/Mar 15 g 250 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215159797",
+      "hits": 1,
+      "aliases": [
+        "alim almond 15g prot 250ml mang mar",
+        "alim almond prot mang mar 15 g 250 ml",
+        "alim almond prot mang/mar | massa:15g | volume:250ml"
+      ],
+      "descricao_base": "alim almond prot mang/mar",
+      "medidas": [
+        "massa:15g",
+        "volume:250ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "beb lac piracanjuba 250 mll la creme gold": {
+      "descricao": "Beb Lac Piracanjuba 250 mll La Creme Gold",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215159735",
+      "hits": 1,
+      "aliases": [
+        "beb lac piracanjuba 250 mll la creme gold",
+        "beb lac piracanjuba 250mll la creme gold"
+      ],
+      "descricao_base": "beb lac piracanjuba 250 mll la creme gold",
+      "medidas": [],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "alim almond prot caramelo | massa:15g | volume:250ml": {
+      "descricao": "Alim Almond Prot Caramelo 15 g 250 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215159810",
+      "hits": 1,
+      "aliases": [
+        "alim almond 15g prot 250ml caramelo",
+        "alim almond prot caramelo 15 g 250 ml",
+        "alim almond prot caramelo | massa:15g | volume:250ml"
+      ],
+      "descricao_base": "alim almond prot caramelo",
+      "medidas": [
+        "massa:15g",
+        "volume:250ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "choc barra bold pistache | massa:60g": {
+      "descricao": "Choc Barra Bold Pistache 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898755180596",
+      "hits": 1,
+      "aliases": [
+        "choc barra bold pistache 60 g",
+        "choc barra bold pistache 60g",
+        "choc barra bold pistache | massa:60g"
+      ],
+      "descricao_base": "choc barra bold pistache",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "cerv skol c/12 multipack | volume:473ml": {
+      "descricao": "Cerv Skol c/12 Multipack 473 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991294553",
+      "hits": 1,
+      "aliases": [
+        "cerv skol 473ml c 12 multipack",
+        "cerv skol c 12 multipack 473 ml",
+        "cerv skol c/12 multipack | volume:473ml"
+      ],
+      "descricao_base": "cerv skol c/12 multipack",
+      "medidas": [
+        "volume:473ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "barril draft beer heineken | volume:5000ml": {
+      "descricao": "Barril Draft Beer Heineken 5 l",
+      "unidade": "Unid.",
+      "codigo_barras": "8712000025649",
+      "hits": 1,
+      "aliases": [
+        "barril draft beer heineken 5 l",
+        "barril draft beer heineken 5l",
+        "barril draft beer heineken | volume:5000ml"
+      ],
+      "descricao_base": "barril draft beer heineken",
+      "medidas": [
+        "volume:5000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "bisc vitarella maria baun | massa:350g": {
+      "descricao": "Bisc Vitarella Maria Baun 350 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896213006365",
+      "hits": 1,
+      "aliases": [
+        "bisc vitarella maria baun 350 g",
+        "bisc vitarella maria baun 350g",
+        "bisc vitarella maria baun | massa:350g"
+      ],
+      "descricao_base": "bisc vitarella maria baun",
+      "medidas": [
+        "massa:350g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "bisc 3 de maio salitos queijo | massa:100g": {
+      "descricao": "Bisc 3 De Maio Salitos Queijo 100 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898008910048",
+      "hits": 1,
+      "aliases": [
+        "bisc 3 de maio salitos queijo 100 g",
+        "bisc 3 de maio salitos queijo 100g",
+        "bisc 3 de maio salitos queijo | massa:100g"
+      ],
+      "descricao_base": "bisc 3 de maio salitos queijo",
+      "medidas": [
+        "massa:100g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "bisc skin doce chocolate | massa:350g": {
+      "descricao": "Bisc Skin Doce Chocolate 350 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898185761822",
+      "hits": 1,
+      "aliases": [
+        "bisc skin doce chocolate 350 g",
+        "bisc skin doce chocolate 350g",
+        "bisc skin doce chocolate | massa:350g"
+      ],
+      "descricao_base": "bisc skin doce chocolate",
+      "medidas": [
+        "massa:350g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "cafe kimimo vacuo | massa:250g": {
+      "descricao": "Café Kimimo Vacuo 250 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896224817189",
+      "hits": 1,
+      "aliases": [
+        "cafe kimimo vacuo 250 g",
+        "cafe kimimo vacuo 250g",
+        "cafe kimimo vacuo | massa:250g"
+      ],
+      "descricao_base": "cafe kimimo vacuo",
+      "medidas": [
+        "massa:250g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "mini pizza brotinho frango | contagem:2un | massa:280g": {
+      "descricao": "Mini Pizza Brotinho c/2 un Frango. 280 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7899966681933",
+      "hits": 1,
+      "aliases": [
+        "mini pizza brotinho c 2 un frango 280 g",
+        "mini pizza brotinho c 2un frango 280g",
+        "mini pizza brotinho frango | contagem:2un | massa:280g"
+      ],
+      "descricao_base": "mini pizza brotinho frango",
+      "medidas": [
+        "contagem:2un",
+        "massa:280g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "hamb seara texas fgo burguer | massa:56g": {
+      "descricao": "Hamb Seara Texas Fgo Burguer 56 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7894904578207",
+      "hits": 1,
+      "aliases": [
+        "hamb seara texas fgo burguer 56 g",
+        "hamb seara texas fgo burguer 56g",
+        "hamb seara texas fgo burguer | massa:56g"
+      ],
+      "descricao_base": "hamb seara texas fgo burguer",
+      "medidas": [
+        "massa:56g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "hamb brasa carne bov/frag | massa:56g": {
+      "descricao": "Hamb Brasa Carne Bov/Frag 56 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898600721783",
+      "hits": 1,
+      "aliases": [
+        "hamb brasa carne bov frag 56 g",
+        "hamb brasa carne bov frag 56g",
+        "hamb brasa carne bov/frag | massa:56g"
+      ],
+      "descricao_base": "hamb brasa carne bov/frag",
+      "medidas": [
+        "massa:56g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "ling defumada paio perdigao | massa:370g": {
+      "descricao": "Ling Defumada Paio Perdigao 370 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891515892401",
+      "hits": 1,
+      "aliases": [
+        "ling defumada paio perdigao 370 g",
+        "ling defumada paio perdigao 370g",
+        "ling defumada paio perdigao | massa:370g"
+      ],
+      "descricao_base": "ling defumada paio perdigao",
+      "medidas": [
+        "massa:370g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-09T14:08:23"
     }
   }
 }
