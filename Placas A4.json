@@ -35766,5 +35766,21 @@
     "produto": "Cerv Itaipava Lt 473ml",
     "preco": "3,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "10:32:35",
+    "feito_por": "Caio",
+    "produto": "Maca Nacional Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "10:32:35",
+    "feito_por": "Caio",
+    "produto": "Mamao Havai Kg",
+    "preco": "3,98",
+    "validade_oferta_ate": "09/12/2026"
   }
 ]
