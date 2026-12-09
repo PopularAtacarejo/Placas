@@ -60286,5 +60286,37 @@
     "produto": "Cerv Imperio Ultra Gfa 275ml",
     "preco": "4,45",
     "validade_oferta_ate": "10/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "11:41:59",
+    "feito_por": "Eduarda",
+    "produto": "Mamao Havai Kg",
+    "preco": "3,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "12:04:08",
+    "feito_por": "Eduarda",
+    "produto": "Chareu C/Osso Kg",
+    "preco": "28,98",
+    "validade_oferta_ate": "09/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "13:33:49",
+    "feito_por": "Cauan",
+    "produto": "Azeitona Vde Vale Fert.C/Cebola 130g",
+    "preco": "9,98",
+    "validade_oferta_ate": "19/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "13:55:59",
+    "feito_por": "Paulo",
+    "produto": "Coalhada Bom Leite Desn Ameixa 140g",
+    "preco": "1,48",
+    "validade_oferta_ate": "30/12/2026"
   }
 ]
