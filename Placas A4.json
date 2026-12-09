@@ -35830,5 +35830,21 @@
     "produto": "Azeitona Vde Vale Fert.C/Cebola 130g",
     "preco": "9,98",
     "validade_oferta_ate": "19/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "16:40:45",
+    "feito_por": "Jeferson",
+    "produto": "Maçã Redinha Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "16:40:45",
+    "feito_por": "Jeferson",
+    "produto": "Abobrinha Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
   }
 ]
