@@ -30365,5 +30365,29 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:23:52",
+    "placa": 8,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Ling Coz Mista Sadia Defum 215 g",
+        "preco": "10,98",
+        "unidade": "Unid.",
+        "validade_oferta": "20/12/2026",
+        "codigo_barras": "7891515606831",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Mortadela Defumada Cubos Kg",
+        "preco": "19,98",
+        "unidade": "Kg",
+        "validade_oferta": "30/06/2027"
+      }
+    ]
   }
 ]
