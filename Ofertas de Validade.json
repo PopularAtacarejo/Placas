@@ -30145,5 +30145,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:13:17",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Beb Lac Piracanjuba 250 mll La Creme Gold",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/12/2026",
+        "codigo_barras": "7898215159735",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Alim Almond Prot Caramelo 15 g 250 ml",
+        "preco": "8,75",
+        "unidade": "Unid.",
+        "validade_oferta": "10/12/2026",
+        "codigo_barras": "7898215159810",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Choc Barra Bold Pistache 60 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7898755180596",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Cerv Skol c/12 Multipack 473 ml",
+        "preco": "51,48",
+        "unidade": "Unid.",
+        "validade_oferta": "13/12/2026",
+        "codigo_barras": "7891991294553",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
