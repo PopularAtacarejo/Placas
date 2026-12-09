@@ -35742,5 +35742,13 @@
     "produto": "Cha De Fora Kg",
     "preco": "41,98",
     "validade_oferta_ate": "08/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "09:20:57",
+    "feito_por": "Felipe",
+    "produto": "Barril Draft Beer Heineken 5l",
+    "preco": "89,98",
+    "validade_oferta_ate": "13/12/2026"
   }
 ]
