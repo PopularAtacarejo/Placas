@@ -30057,5 +30057,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:10:41",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Gelatina Aptiva Frutas Verm 12 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896327513971",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Geleia De Frutas Vermelhas Diet B.Principio 230 g",
+        "preco": "17,48",
+        "unidade": "Unid.",
+        "validade_oferta": "09/12/2026",
+        "codigo_barras": "7897500600150",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Barra Cer.S.Braz Cappuccino - Un 25 g",
+        "preco": "2,18",
+        "unidade": "Unid.",
+        "validade_oferta": "09/12/2026",
+        "codigo_barras": "7891091048445",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Barra Probiotica Wheybar Amendoin c/caramelo 38 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "09/12/2026",
+        "codigo_barras": "7899941202009",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
