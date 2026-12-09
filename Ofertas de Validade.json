@@ -30101,5 +30101,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:11:58",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Choc Barra Bold Cookies Black 60 g",
+        "preco": "13,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7898755180343",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc 3 De Maio Salitos Salame 100 g",
+        "preco": "2,48",
+        "unidade": "Unid.",
+        "validade_oferta": "17/12/2026",
+        "codigo_barras": "7898008910055",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Beb Láctea Parmalat Wheyfit Baunilha 250 ml",
+        "preco": "5,75",
+        "unidade": "Unid.",
+        "validade_oferta": "24/12/2026",
+        "codigo_barras": "7891097104329",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Alim Almond Prot Mang/Mar 15 g 250 ml",
+        "preco": "8,78",
+        "unidade": "Unid.",
+        "validade_oferta": "16/12/2026",
+        "codigo_barras": "7898215159797",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
