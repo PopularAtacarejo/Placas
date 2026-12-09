@@ -30277,5 +30277,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "09/12/2026",
+    "hora": "14:20:11",
+    "placa": 6,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Azeitona Vde Vale Fert.c/cebola 130 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/12/2026",
+        "codigo_barras": "7896272012604",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Café Kimimo Vacuo 250 g",
+        "preco": "9,99",
+        "unidade": "Unid.",
+        "validade_oferta": "15/12/2026",
+        "codigo_barras": "7896224817189",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Pizza Frango Delicia Mineira 400 g",
+        "preco": "13,48",
+        "unidade": "Unid.",
+        "validade_oferta": "11/12/2026",
+        "codigo_barras": "7898311230031",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Mini Pizza Brotinho c/2 un Frango. 280 g",
+        "preco": "10,48",
+        "unidade": "Unid.",
+        "validade_oferta": "14/12/2026",
+        "codigo_barras": "7899966681933",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
