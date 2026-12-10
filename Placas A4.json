@@ -35846,5 +35846,13 @@
     "produto": "Abobrinha Kg",
     "preco": "4,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-10",
+    "horario": "08:45:34",
+    "feito_por": "Douglas",
+    "produto": "Requeijao Pocos De Caldas Trad 200g",
+    "preco": "7,98",
+    "validade_oferta_ate": "30/12/2026"
   }
 ]
