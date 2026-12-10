@@ -60318,5 +60318,29 @@
     "produto": "Coalhada Bom Leite Desn Ameixa 140g",
     "preco": "1,48",
     "validade_oferta_ate": "30/12/2026"
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "16:40:45",
+    "feito_por": "Jeferson",
+    "produto": "Maçã Redinha Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-09",
+    "horario": "16:40:45",
+    "feito_por": "Jeferson",
+    "produto": "Abobrinha Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-10",
+    "horario": "08:36:35",
+    "feito_por": "Ana",
+    "produto": "Choc.Arcor Bon o Bon Brigadeiro 450g",
+    "preco": "29,98",
+    "validade_oferta_ate": "27/01/2027"
   }
 ]
