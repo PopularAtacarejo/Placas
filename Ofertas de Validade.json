@@ -30389,5 +30389,49 @@
         "validade_oferta": "30/06/2027"
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "10/12/2026",
+    "hora": "09:40:36",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Cerv Puro Malte Eisenbahn Lt Un 350 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "25/12/2026",
+        "codigo_barras": "7898367983790",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Cerv Heineken Z.Alc 330 ml",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/12/2026",
+        "codigo_barras": "7896045506040",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Beb Isotonico Tnt Limão 500 ml",
+        "preco": "4,48",
+        "unidade": "Unid.",
+        "validade_oferta": "27/12/2026",
+        "codigo_barras": "7898377661718",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Suco Del Valle Laranja 450 ml",
+        "preco": "3,48",
+        "unidade": "Unid.",
+        "validade_oferta": "18/12/2026",
+        "codigo_barras": "7894900556056",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
