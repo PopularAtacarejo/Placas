@@ -30433,5 +30433,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "10/12/2026",
+    "hora": "09:42:27",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Cerv Sol Premium 0.0 330 ml",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "14/12/2026",
+        "codigo_barras": "7896045507368",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Cerv Petra Ultra s Gluten Ln 275 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7898377663071",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Caixa Choc Favorito Lacta 131,4 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "04/01/2027",
+        "codigo_barras": "7622202301391",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Choc.Arcor Bon o Bon Mix 165 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "07/01/2027",
+        "codigo_barras": "7898142859166",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
