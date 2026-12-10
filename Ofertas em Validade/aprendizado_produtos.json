@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-09T14:08:23",
+  "atualizado_em": "2026-12-10T09:37:39",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -1462,7 +1462,7 @@
       "descricao": "Beb Isotonico Tnt Limão 500 ml",
       "unidade": "Unid.",
       "codigo_barras": "7898377661718",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "beb isotonico tnt limao 500 ml",
         "beb isotonico tnt limao 500ml",
@@ -1473,7 +1473,7 @@
         "volume:500ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-18T15:15:12"
+      "atualizado_em": "2026-12-10T09:37:39"
     },
     "lavitan creatina po fr | massa:150g": {
       "descricao": "Lavitan Creatina Pó Fr C/ 150g",
@@ -20224,7 +20224,7 @@
       "descricao": "Cerv Heineken Z.Alc 330 ml",
       "unidade": "Unid.",
       "codigo_barras": "7896045506040",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "cerv heineken z alc 330 ml",
         "cerv heineken z alc 330ml",
@@ -20235,7 +20235,7 @@
         "volume:330ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-18T15:15:12"
+      "atualizado_em": "2026-12-10T09:37:39"
     },
     "cerv premium sol ln | volume:330ml": {
       "descricao": "Cerv Premium Sol Ln 330 ml",
@@ -22784,7 +22784,7 @@
       "descricao": "Cerv Sol Premium 0.0 330 ml",
       "unidade": "Unid.",
       "codigo_barras": "7896045507368",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "cerv sol premium 0 0 330 ml",
         "cerv sol premium 0 0 330ml",
@@ -22795,13 +22795,13 @@
         "volume:330ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-18T15:15:12"
+      "atualizado_em": "2026-12-10T09:37:39"
     },
     "cerv petra ultra s gluten ln | volume:275ml": {
       "descricao": "Cerv Petra Ultra s Gluten Ln 275 ml",
       "unidade": "Unid.",
       "codigo_barras": "7898377663071",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "cerv petra ultra s gluten ln 275 ml",
         "cerv petra ultra s gluten ln 275ml",
@@ -22812,7 +22812,7 @@
         "volume:275ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-18T15:15:12"
+      "atualizado_em": "2026-12-10T09:37:39"
     },
     "cerv brahma chopp zero ln | volume:355ml": {
       "descricao": "Cerv Brahma Chopp Zero Ln 355 ml",
@@ -24184,6 +24184,108 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-12-09T14:08:23"
+    },
+    "cerv puro malte eisenbahn lt un | volume:350ml": {
+      "descricao": "Cerv Puro Malte Eisenbahn Lt Un 350 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898367983790",
+      "hits": 1,
+      "aliases": [
+        "cerv puro malte eisenbahn lt un 350 ml",
+        "cerv puro malte eisenbahn lt un 350ml",
+        "cerv puro malte eisenbahn lt un | volume:350ml"
+      ],
+      "descricao_base": "cerv puro malte eisenbahn lt un",
+      "medidas": [
+        "volume:350ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
+    },
+    "suco del valle laranja | volume:450ml": {
+      "descricao": "Suco Del Valle Laranja 450 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7894900556056",
+      "hits": 1,
+      "aliases": [
+        "suco del valle laranja 450 ml",
+        "suco del valle laranja 450ml",
+        "suco del valle laranja | volume:450ml"
+      ],
+      "descricao_base": "suco del valle laranja",
+      "medidas": [
+        "volume:450ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
+    },
+    "caixa choc favorito lacta | massa:131.4g": {
+      "descricao": "Caixa Choc Favorito Lacta 131,4 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7622202301391",
+      "hits": 1,
+      "aliases": [
+        "caixa choc favorito lacta 131 4 g",
+        "caixa choc favorito lacta 131 4g",
+        "caixa choc favorito lacta | massa:131.4g"
+      ],
+      "descricao_base": "caixa choc favorito lacta",
+      "medidas": [
+        "massa:131.4g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
+    },
+    "choc arcor bon o bon mix | massa:165g": {
+      "descricao": "Choc.Arcor Bon o Bon Mix 165 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898142859166",
+      "hits": 1,
+      "aliases": [
+        "choc arcor bon o bon mix 165 g",
+        "choc arcor bon o bon mix 165g",
+        "choc arcor bon o bon mix | massa:165g"
+      ],
+      "descricao_base": "choc arcor bon o bon mix",
+      "medidas": [
+        "massa:165g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
+    },
+    "choc arcor bon o bon brigadeiro | massa:450g": {
+      "descricao": "Choc.Arcor Bon o Bon Brigadeiro 450 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898142867161",
+      "hits": 1,
+      "aliases": [
+        "choc arcor bon o bon brigadeiro 450 g",
+        "choc arcor bon o bon brigadeiro 450g",
+        "choc arcor bon o bon brigadeiro | massa:450g"
+      ],
+      "descricao_base": "choc arcor bon o bon brigadeiro",
+      "medidas": [
+        "massa:450g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
+    },
+    "bala canudinho twist unicorn mor big | massa:26g": {
+      "descricao": "Bala Canudinho Twist Unicorn Mor Big 26 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896451917225",
+      "hits": 1,
+      "aliases": [
+        "bala canudinho twist unicorn mor big 26 g",
+        "bala canudinho twist unicorn mor big 26g",
+        "bala canudinho twist unicorn mor big | massa:26g"
+      ],
+      "descricao_base": "bala canudinho twist unicorn mor big",
+      "medidas": [
+        "massa:26g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-10T09:37:39"
     }
   }
 }
