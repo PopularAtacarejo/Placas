@@ -60342,5 +60342,29 @@
     "produto": "Choc.Arcor Bon o Bon Brigadeiro 450g",
     "preco": "29,98",
     "validade_oferta_ate": "27/01/2027"
+  },
+  {
+    "data": "2026-12-10",
+    "horario": "08:45:34",
+    "feito_por": "Douglas",
+    "produto": "Requeijao Pocos De Caldas Trad 200g",
+    "preco": "7,98",
+    "validade_oferta_ate": "30/12/2026"
+  },
+  {
+    "data": "2026-12-10",
+    "horario": "09:22:38",
+    "feito_por": "Allicia",
+    "produto": "Hidratante Labial Carmed Fini Dentadura 10g",
+    "preco": "5,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-10",
+    "horario": "09:22:38",
+    "feito_por": "Allicia",
+    "produto": "Hidratante Labial Carmed Fini Banana 10g",
+    "preco": "5,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
