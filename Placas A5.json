@@ -43982,5 +43982,69 @@
     "produto": "Cerv Imperio P.malte Lt 473ml",
     "preco": "3,98",
     "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Cenoura Kg",
+    "preco": "7,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Pinha Kg",
+    "preco": "19,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Batata Doce Roxa Vitoria Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Tomate Kg",
+    "preco": "8,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:54:57",
+    "feito_por": "Josenildo",
+    "produto": "Empanado Perdigao Fgo Rech Qjo/Pres 100g",
+    "preco": "3,98",
+    "validade_oferta_ate": "13/12/2026"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:54:57",
+    "feito_por": "Josenildo",
+    "produto": "Mini Pizza Brotinho C/2un Calabre.280g",
+    "preco": "9,98",
+    "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:54:57",
+    "feito_por": "Josenildo",
+    "produto": "Mini Pizza Brotinho C/2un Frango.280g",
+    "preco": "9,98",
+    "validade_oferta_ate": "14/12/2026"
   }
 ]
