@@ -60446,5 +60446,21 @@
     "produto": "Salame Italiano Seara 100g",
     "preco": "9,98",
     "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "08:36:35",
+    "feito_por": "Ana",
+    "produto": "Granola Tia Sonia Cast Do Para 200g",
+    "preco": "4,98",
+    "validade_oferta_ate": "27/02/2027"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "08:36:35",
+    "feito_por": "Ana",
+    "produto": "Granola Tia Sonia Trad 200g",
+    "preco": "3,98",
+    "validade_oferta_ate": "10/01/2027"
   }
 ]
