@@ -36366,5 +36366,45 @@
     "produto": "Sobrecoxa De Frango a Granel Kg",
     "preco": "13,98",
     "validade_oferta_ate": "14/12/2026"
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Cenoura Kg",
+    "preco": "7,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Pinha Kg",
+    "preco": "19,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Batata Doce Roxa Vitoria Kg",
+    "preco": "4,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-11",
+    "horario": "15:50:21",
+    "feito_por": "Eduarda",
+    "produto": "Tomate Kg",
+    "preco": "8,98",
+    "validade_oferta_ate": ""
   }
 ]
