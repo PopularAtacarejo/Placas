@@ -36462,5 +36462,29 @@
     "produto": "Batata Doce Roxa Vitoria Kg",
     "preco": "4,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "09:54:37",
+    "feito_por": "Eduarda",
+    "produto": "Uva Vitoria Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "09:54:37",
+    "feito_por": "Eduarda",
+    "produto": "Chuchu Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "09:54:37",
+    "feito_por": "Eduarda",
+    "produto": "Maracuja Kg",
+    "preco": "16,98",
+    "validade_oferta_ate": ""
   }
 ]
