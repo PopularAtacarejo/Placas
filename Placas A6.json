@@ -61166,5 +61166,21 @@
     "produto": "Bisc Marilan 137g Pit Stop diversos sabores",
     "preco": "4,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "09:03:14",
+    "feito_por": "Allicia",
+    "produto": "Docigoma Tubo Sortido 30g",
+    "preco": "0,48",
+    "validade_oferta_ate": "20/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "09:31:25",
+    "feito_por": "Paulo",
+    "produto": "Queijo Parm Azul Cilind Faixa Azul 195g",
+    "preco": "19,98",
+    "validade_oferta_ate": "15/12/2026"
   }
 ]
