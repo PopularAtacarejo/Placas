@@ -36510,5 +36510,45 @@
     "produto": "Melancia Kg",
     "preco": "2,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "10:57:06",
+    "feito_por": "Eduarda",
+    "produto": "ACEM C/OSSO",
+    "preco": "27,98",
+    "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "10:57:06",
+    "feito_por": "Eduarda",
+    "produto": "COXÃO DURO /CHÃ DE FORA",
+    "preco": "41,98",
+    "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "10:57:06",
+    "feito_por": "Eduarda",
+    "produto": "CHAMBARIL",
+    "preco": "22,48",
+    "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "10:57:06",
+    "feito_por": "Eduarda",
+    "produto": "Galinha Cong Bip Alimentos Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-14",
+    "horario": "10:57:06",
+    "feito_por": "Eduarda",
+    "produto": "Margarina Primor C/Sal 3kg",
+    "preco": "27,98",
+    "validade_oferta_ate": "15/12/2026"
   }
 ]
