@@ -36910,5 +36910,21 @@
     "produto": "Salsichao Copacol 600g",
     "preco": "5,98",
     "validade_oferta_ate": "15/12/2026"
+  },
+  {
+    "data": "2026-12-15",
+    "horario": "15:12:19",
+    "feito_por": "Eduarda",
+    "produto": "Melancia Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-15",
+    "horario": "15:12:19",
+    "feito_por": "Eduarda",
+    "produto": "Laranja Pera Kg",
+    "preco": "2,98",
+    "validade_oferta_ate": ""
   }
 ]
