@@ -62270,5 +62270,29 @@
     "produto": "Queijo Coalho Batalha Zero/Lac Kg",
     "preco": "49,98",
     "validade_oferta_ate": "23/12/2026"
+  },
+  {
+    "data": "2026-12-16",
+    "horario": "15:42:01",
+    "feito_por": "Paulo",
+    "produto": "Queijo Mussarela Fat Tirolez 150g",
+    "preco": "12,98",
+    "validade_oferta_ate": "26/12/2026"
+  },
+  {
+    "data": "2026-12-16",
+    "horario": "15:42:01",
+    "feito_por": "Paulo",
+    "produto": "Requeijao Cremoso Catupiry Trad 200g",
+    "preco": "8,98",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-16",
+    "horario": "15:42:01",
+    "feito_por": "Paulo",
+    "produto": "Requeijao Nestle Light 200g",
+    "preco": "7,98",
+    "validade_oferta_ate": "19/12/2026"
   }
 ]
