@@ -30591,5 +30591,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "17/12/2026",
+    "hora": "15:33:41",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Vitarella Delicita Salg Presunto 138 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "21/12/2026",
+        "codigo_barras": "7896213005009",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Marilan Pit Stop Presu 137 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896003739459",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Chicle Arcor Plutonita Gelo 180 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891118011056",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Cx Bombom Trento Momentos 168 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896306625923",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
