@@ -30547,5 +30547,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "17/12/2026",
+    "hora": "15:32:35",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Marilan Pit Stop Presunto 137 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896003739442",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Marilan Pit Stop Pizza 137 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896003739435",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Marilan Pit Stop Original 137 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896003739404",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Marilan Pit Stop Pão Na Chapa 137 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/12/2026",
+        "codigo_barras": "7896003739428",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
