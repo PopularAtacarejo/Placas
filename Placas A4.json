@@ -37102,5 +37102,37 @@
     "produto": "Batata Mccain Pre-Frita 9mm 720g",
     "preco": "21,98",
     "validade_oferta_ate": "18/12/2026"
+  },
+  {
+    "data": "2026-12-17",
+    "horario": "14:58:18",
+    "feito_por": "Eduarda",
+    "produto": "Limpa Vidros Cif 20% Desc 500ml",
+    "preco": "4,98",
+    "validade_oferta_ate": "30/01/2027"
+  },
+  {
+    "data": "2026-12-17",
+    "horario": "14:58:18",
+    "feito_por": "Eduarda",
+    "produto": "Limpador Cif Crem Prof Laranja 450ml",
+    "preco": "16,98",
+    "validade_oferta_ate": "30/01/2027"
+  },
+  {
+    "data": "2026-12-17",
+    "horario": "14:58:18",
+    "feito_por": "Eduarda",
+    "produto": "Lava Roupas Po Omo Lavag Perf Sanitiza Cx 800g",
+    "preco": "12,48",
+    "validade_oferta_ate": "30/01/2027"
+  },
+  {
+    "data": "2026-12-17",
+    "horario": "14:58:18",
+    "feito_por": "Eduarda",
+    "produto": "Lava Roupa Omo Po Lavanda Cx 1,6kg",
+    "preco": "21,98",
+    "validade_oferta_ate": "30/01/2027"
   }
 ]
