@@ -1,8 +1,14 @@
 [
   {
     "usuario": "Eduarda",
-    "senha_hash": "pbkdf2_sha256$390000$HKCdWwdjtHSzScBb8HqxQQ$RD999cMLOXTbJy9sl26baTgp9eOhoxjNUFud6zUVjWk",
+    "senha_hash": "pbkdf2_sha256$390000$1Etq-WLAl03HtgclmhTJNw$NCmZUSePPAasIkvoTa7t_sDLzauU1FXuSQQ78M8jmK4",
     "permissoes": {
+      "page_android": false,
+      "page_n8n": false,
+      "page_radio": false,
+      "page_telegram": false,
+      "page_whatsapp": false,
+      "page_messages": false,
       "page_plates": true,
       "page_labels": false,
       "page_printers": false,
@@ -18,9 +24,6 @@
       "page_users": false,
       "page_ai": false,
       "page_sheets": false,
-      "page_telegram": false,
-      "page_whatsapp": false,
-      "page_messages": false,
       "page_profile": true,
       "can_manage_users": false,
       "can_configure_plates": true,
