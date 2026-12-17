@@ -30503,5 +30503,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "17/12/2026",
+    "hora": "15:31:30",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Limpa Vidros Cif 20% Desc 500 ml",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891150073500",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Limpador Cif Crem Prof Laranja 450 ml",
+        "preco": "16,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891150034365",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Lava Roupas Pó Omo Lavag Perf Sanitiza Cx 800 g",
+        "preco": "12,48",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891150072138",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Lava Roupa Omo Pó Lavanda Cx 1,6 kg",
+        "preco": "21,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891150080201",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
