@@ -30723,5 +30723,22 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "17/12/2026",
+    "hora": "15:36:31",
+    "placa": 6,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Choc.Arcor Bon o Bon Brigadeiro 450 g",
+        "preco": "29,98",
+        "unidade": "Unid.",
+        "validade_oferta": "27/01/2027",
+        "codigo_barras": "7898142867161",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
