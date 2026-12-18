@@ -37526,5 +37526,37 @@
     "produto": "Mortadela Div. Sabores Tony 500g",
     "preco": "11,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "16:00:03",
+    "feito_por": "Eduarda",
+    "produto": "CARNE MOIDA DE SEGUNDA",
+    "preco": "25,98",
+    "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "16:00:03",
+    "feito_por": "Eduarda",
+    "produto": "ACEM C/OSSO",
+    "preco": "27,98",
+    "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "16:00:03",
+    "feito_por": "Eduarda",
+    "produto": "Salsicha Perdigão Kg",
+    "preco": "10,98",
+    "validade_oferta_ate": "21/12/2026"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "16:00:03",
+    "feito_por": "Eduarda",
+    "produto": "Batata Cong Mccain 1,5kg",
+    "preco": "36,98",
+    "validade_oferta_ate": "21/12/2026"
   }
 ]
