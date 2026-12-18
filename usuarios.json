@@ -70,6 +70,16 @@
     "telefone": "82981190340"
   },
   {
+    "usuario": "Lucas",
+    "senha_hash": "pbkdf2_sha256$390000$SDUf31DC-2hXVF3UYuJCMg$HbeO7K8-L4VRq-J6GHLvrEsz7BHXUu88Q5FFl4LXI7c",
+    "nome": "José Lucas",
+    "perfil": "Gerador de Placas",
+    "ativo": true,
+    "email": "lucasmarquesjlmg@gmail.com",
+    "telefone": "82981882103",
+    "permissoes": {}
+  },
+  {
     "usuario": "Repositor",
     "senha_hash": "pbkdf2_sha256$390000$dH0-WG9r6KBoravI-3kgfg$eixndArf4WwWDj9iX71qh1kBsXuydsPfD0qgQqsr5aA",
     "permissoes": {},
