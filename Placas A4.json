@@ -37510,5 +37510,21 @@
     "produto": "Sh.Inf.Johnson Baby 2em1 200ml",
     "preco": "19,98",
     "validade_oferta_ate": "31/01/2027"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "15:30:52",
+    "feito_por": "Jeferson Santos",
+    "produto": "Mortadela Tony Div. Sabores 1kg",
+    "preco": "22,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "15:30:52",
+    "feito_por": "Jeferson Santos",
+    "produto": "Mortadela Div. Sabores Tony 500g",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
   }
 ]
