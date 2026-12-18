@@ -64830,5 +64830,45 @@
     "produto": "Cerv Heineken Ultimate Lt 350ml",
     "preco": "6,88",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "18:20:36",
+    "feito_por": "Jeferson Santos",
+    "produto": "Iog Batavo Grego Pt Tradicional 100g",
+    "preco": "1,98",
+    "validade_oferta_ate": "02/01/2027"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "18:20:36",
+    "feito_por": "Jeferson Santos",
+    "produto": "Beb Lactea Elege Mor/Amx Bdj 510g",
+    "preco": "1,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "18:20:36",
+    "feito_por": "Jeferson Santos",
+    "produto": "Iog Batavo Natural Int 510g",
+    "preco": "2,98",
+    "validade_oferta_ate": "02/01/2027"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "18:20:36",
+    "feito_por": "Jeferson Santos",
+    "produto": "Iog Parmalat Fit Coco 850g",
+    "preco": "3,98",
+    "validade_oferta_ate": "02/12/2027"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "18:20:36",
+    "feito_por": "Jeferson Santos",
+    "produto": "Iog Pedacos De Frutas Coco 450g",
+    "preco": "4,98",
+    "validade_oferta_ate": "02/01/2027"
   }
 ]
