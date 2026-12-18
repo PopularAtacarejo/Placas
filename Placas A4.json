@@ -37566,5 +37566,13 @@
     "produto": "CARNE MOIDA DE SEGUNDA",
     "preco": "25,98",
     "validade_oferta_ate": "18/12/2026"
+  },
+  {
+    "data": "2026-12-18",
+    "horario": "16:18:17",
+    "feito_por": "Jeferson Santos",
+    "produto": "CARNE MOIDA DE SEGUNDA",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
   }
 ]
