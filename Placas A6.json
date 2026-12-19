@@ -65014,5 +65014,37 @@
     "produto": "Shampoo Joao e Maria Baby Glic 200ml",
     "preco": "11,98",
     "validade_oferta_ate": "31/01/2027"
+  },
+  {
+    "data": "2026-12-19",
+    "horario": "08:11:54",
+    "feito_por": "Ana",
+    "produto": "Doritos Ketchup 110g",
+    "preco": "11,98",
+    "validade_oferta_ate": "04/01/2027"
+  },
+  {
+    "data": "2026-12-19",
+    "horario": "08:11:54",
+    "feito_por": "Ana",
+    "produto": "Salgadinho Fandangos Queijo 105g",
+    "preco": "9,98",
+    "validade_oferta_ate": "18/01/2027"
+  },
+  {
+    "data": "2026-12-19",
+    "horario": "08:11:54",
+    "feito_por": "Ana",
+    "produto": "Batata Fries Coringa Bacon 40g",
+    "preco": "2,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-19",
+    "horario": "08:11:54",
+    "feito_por": "Ana",
+    "produto": "Amendoim Japones Yoki 120g",
+    "preco": "5,98",
+    "validade_oferta_ate": "19/01/2027"
   }
 ]
