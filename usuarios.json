@@ -72,12 +72,12 @@
   {
     "usuario": "Lucas",
     "senha_hash": "pbkdf2_sha256$390000$SDUf31DC-2hXVF3UYuJCMg$HbeO7K8-L4VRq-J6GHLvrEsz7BHXUu88Q5FFl4LXI7c",
+    "permissoes": {},
     "nome": "José Lucas",
     "perfil": "Gerador de Placas",
     "ativo": true,
     "email": "lucasmarquesjlmg@gmail.com",
-    "telefone": "82981882103",
-    "permissoes": {}
+    "telefone": "82981882103"
   },
   {
     "usuario": "Repositor",
