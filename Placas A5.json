@@ -45534,5 +45534,37 @@
     "produto": "Salame Italiano Seara 100g",
     "preco": "9,98",
     "validade_oferta_ate": "20/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "08:49:46",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo 400g diversos sabores",
+    "preco": "24,98",
+    "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "08:49:46",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Arcor 430g diversos sabores",
+    "preco": "32,98",
+    "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "09:17:25",
+    "feito_por": "Eduarda",
+    "produto": "Assad Oval Alta 4,5l",
+    "preco": "12,58",
+    "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "09:17:25",
+    "feito_por": "Eduarda",
+    "produto": "Assadeira Alum Oval Vabene 7l",
+    "preco": "10,98",
+    "validade_oferta_ate": "24/12/2026"
   }
 ]
