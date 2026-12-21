@@ -37686,5 +37686,21 @@
     "produto": "Pres Coz. S/Capa Rezende Kg (interno)",
     "preco": "27,98",
     "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "08:49:46",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo 400g diversos sabores",
+    "preco": "24,98",
+    "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "08:49:46",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Arcor 430g diversos sabores",
+    "preco": "32,98",
+    "validade_oferta_ate": "24/12/2026"
   }
 ]
