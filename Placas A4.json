@@ -37886,5 +37886,53 @@
     "produto": "Abacate Kg",
     "preco": "10,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "CARNE MOÍDA DE SEGUNDA",
+    "preco": "25,98",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "COXÃO DURO /CHÃ DE FORA",
+    "preco": "41,98",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA PONTA DE AGULHA",
+    "preco": "24,48",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "Ling Toscana Frango Lar Kg",
+    "preco": "14,98",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "Filé De Peito Jagua Bdj 1kg",
+    "preco": "20,48",
+    "validade_oferta_ate": "22/12/2026"
+  },
+  {
+    "data": "2026-12-21",
+    "horario": "16:54:15",
+    "feito_por": "Eduarda",
+    "produto": "Carne Moida Fortboi 500g",
+    "preco": "10,98",
+    "validade_oferta_ate": "22/12/2026"
   }
 ]
