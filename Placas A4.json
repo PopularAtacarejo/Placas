@@ -38086,5 +38086,21 @@
     "produto": "Suco De Uva Integral Oq 1l",
     "preco": "14,98",
     "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "14:56:43",
+    "feito_por": "Irineia",
+    "produto": "Multi-Inset Sbp Aero Reckitt L+p-450ml",
+    "preco": "13,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "14:56:43",
+    "feito_por": "Irineia",
+    "produto": "Inset Sbp 380ml Multi Regular",
+    "preco": "12,98",
+    "validade_oferta_ate": "01/01/2027"
   }
 ]
