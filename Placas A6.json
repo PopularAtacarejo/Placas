@@ -65758,5 +65758,69 @@
     "produto": "Cerv Coronita Extra Ln 210ml",
     "preco": "3,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "14:56:43",
+    "feito_por": "Irineia",
+    "produto": "Multi-Inset Sbp Aero Reckitt L+p-450ml",
+    "preco": "13,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "14:56:43",
+    "feito_por": "Irineia",
+    "produto": "Inset Sbp 380ml Multi Regular",
+    "preco": "12,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:00:11",
+    "feito_por": "Eduarda",
+    "produto": "Maracuja Kg",
+    "preco": "18,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:00:11",
+    "feito_por": "Eduarda",
+    "produto": "Maca Nacional Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:01:37",
+    "feito_por": "Eduarda",
+    "produto": "Maracuja Kg",
+    "preco": "18,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:03:00",
+    "feito_por": "Eduarda",
+    "produto": "Maca Nacional Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:10:22",
+    "feito_por": "Eduarda",
+    "produto": "Multi-Inset Sbp Aero Reckitt L+p-450ml",
+    "preco": "13,98",
+    "validade_oferta_ate": "01/01/2027"
+  },
+  {
+    "data": "2026-12-22",
+    "horario": "15:10:22",
+    "feito_por": "Eduarda",
+    "produto": "Inset Sbp 380ml Multi Regular",
+    "preco": "12,98",
+    "validade_oferta_ate": "01/01/2027"
   }
 ]
