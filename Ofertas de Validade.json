@@ -31400,5 +31400,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:13:58",
+    "placa": 16,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Água De Coco Oq 300 ml",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/01/2027",
+        "codigo_barras": "7898942775628",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Água De Coco Mais Frutas Vermelhas 200 ml",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/01/2027",
+        "codigo_barras": "7896004402116",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Beb Isotonico Tnt Tang 500 ml",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7898377661732",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Beb Isotonico Tnt Uva 500 ml",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "17/01/2027",
+        "codigo_barras": "7898377661756",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
