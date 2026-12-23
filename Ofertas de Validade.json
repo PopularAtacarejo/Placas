@@ -31004,5 +31004,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:56:21",
+    "placa": 7,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Pit Stop Marilan Snack Churrasxo 60 gr",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "07/01/2027",
+        "codigo_barras": "7896003740110",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Pit Stop Maril Snack Queijo Nacho 60 gr",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "04/01/2027",
+        "codigo_barras": "7896003740127",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Pit Stop Maril. Snack Calabresa 60 gr",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "05/01/2027",
+        "codigo_barras": "7896003740134",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Marilan Pit Stop Rech Peito Peru 91 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/01/2027",
+        "codigo_barras": "7896003739664",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
