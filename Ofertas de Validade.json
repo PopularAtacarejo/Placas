@@ -31444,5 +31444,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:16:53",
+    "placa": 17,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Cerv Antarctica Subzero Lt 350 ml",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "21/01/2027",
+        "codigo_barras": "7891991010023",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Cerv Skol Zero Sleek Lt 350 ml",
+        "preco": "3,48",
+        "unidade": "Unid.",
+        "validade_oferta": "18/01/2027",
+        "codigo_barras": "7891991308274",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Cerv Brahma Duplo Malte Lt 350 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "02/01/2027",
+        "codigo_barras": "7891991294942",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Cerv Brahma Malzbier Ln 355 ml",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/01/2027",
+        "codigo_barras": "7891149040308",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
