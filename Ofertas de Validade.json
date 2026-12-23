@@ -30740,5 +30740,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:45:46",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Chicle Arcor Plutonita Gelo 180 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891118011056",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Batata Fries Coringa Bacon 40 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7896481100055",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Doritos Ketchup 110 g",
+        "preco": "11,98",
+        "unidade": "Unid.",
+        "validade_oferta": "04/01/2027",
+        "codigo_barras": "7892840823771",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Chicle Arcor Plutonita Mord. Zumbi 180 g",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/01/2027",
+        "codigo_barras": "7891118026265",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
