@@ -31136,5 +31136,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:01:44",
+    "placa": 10,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Piraque Rech Leite Malt. Black c/baun 85 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "12/01/2027",
+        "codigo_barras": "7896024761620",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Rech Piraque Pretty 76 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/01/2027",
+        "codigo_barras": "7896024761323",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Chokolot Vitamas Mais Choc. Branco 65 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7897353902104",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Treloso Rech Brigadeiro 120 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "11/01/2027",
+        "codigo_barras": "7896213005962",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
