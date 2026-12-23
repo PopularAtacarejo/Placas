@@ -31356,5 +31356,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:11:11",
+    "placa": 15,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Suco Del Valle 100% Laranja Tp 1 lt",
+        "preco": "14,98",
+        "unidade": "Unid.",
+        "validade_oferta": "04/01/2027",
+        "codigo_barras": "7894900610017",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Chá Leão Ice Tea Cf Lim Pet 1 l",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7891098040985",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Suco Del Valle Limonada Lt 290 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "21/01/2027",
+        "codigo_barras": "7894900664003",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Suco Misto Uva/Maçã Oq 1 l",
+        "preco": "16,98",
+        "unidade": "Unid.",
+        "validade_oferta": "29/01/2027",
+        "codigo_barras": "7898942775383",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
