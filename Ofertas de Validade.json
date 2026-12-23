@@ -30960,5 +30960,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:54:26",
+    "placa": 6,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc 3 De Maio Salitos Salame 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7898008910055",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc 3 De Maio Salitos Trad 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "25/01/2027",
+        "codigo_barras": "7898008910062",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc 3 De Maio Salitos Queijo 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "27/01/2027",
+        "codigo_barras": "7898008910048",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Petisco Pit Stop Cebola e Salsa 60 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7896003739596",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
