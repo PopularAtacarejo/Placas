@@ -31092,5 +31092,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:59:55",
+    "placa": 9,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Bauducco Wafer Maxi Pistache 104 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7891962075792",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Capricche Wafer Choc Ao Leite 90 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "25/01/2027",
+        "codigo_barras": "7898954857671",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Toddy Rech Morango/Chocolate 100 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7896071024433",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Rech Piraque Morango 76 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7896024761293",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
