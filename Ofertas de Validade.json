@@ -30828,5 +30828,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:49:09",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bombom Ferrero Rocher T 12 150 g",
+        "preco": "52,98",
+        "unidade": "Unid.",
+        "validade_oferta": "20/01/2027",
+        "codigo_barras": "7898024396994",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Ioio Mix Morango 41,9 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "27/01/2027",
+        "codigo_barras": "7899970404153",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Barra Choc Suflair Ao Leite Areado 80 g",
+        "preco": "11,98",
+        "unidade": "Unid.",
+        "validade_oferta": "27/01/2027",
+        "codigo_barras": "7891000329856",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Ferrero Rocher T-4 50 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7898024397861",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
