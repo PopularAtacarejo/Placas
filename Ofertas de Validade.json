@@ -31224,5 +31224,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:05:11",
+    "placa": 12,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Biscoito Arcor Triunfo Tortini Trufa 90 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "26/01/2027",
+        "codigo_barras": "7896058257670",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Biscoito Arcor Triunfo Tortini Morango 90 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "06/01/2027",
+        "codigo_barras": "7896058257663",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Vitarella Tortinhas Morango 140 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/01/2027",
+        "codigo_barras": "7896213005245",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Nestlé Cookies Prestigio 60 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "27/01/2027",
+        "codigo_barras": "7891000339237",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
