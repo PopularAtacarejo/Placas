@@ -31532,5 +31532,31 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:19:59",
+    "placa": 19,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Cerv Coronita Extra Ln 210 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "06/01/2027",
+        "codigo_barras": "7891149108749",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Cerv Spaten One Way 600 ml",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "09/01/2027",
+        "codigo_barras": "7891991297547",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
