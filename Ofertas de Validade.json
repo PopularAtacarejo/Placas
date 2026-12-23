@@ -31268,5 +31268,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:06:54",
+    "placa": 13,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Nescau Cookies Duo 60 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7891000339558",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Waffer Look Itamaraty Doce De Leite 55 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "23/01/2027",
+        "codigo_barras": "7891340303431",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Cr Cracker Vitarella Tostadinha 350 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7896213006310",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Marilan Amant Coco 280 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "05/01/2027",
+        "codigo_barras": "7896003738919",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
