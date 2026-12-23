@@ -31488,5 +31488,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:19:03",
+    "placa": 18,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Cerv Budweiser Zero Ln 330 ml",
+        "preco": "5,78",
+        "unidade": "Unid.",
+        "validade_oferta": "31/01/2027",
+        "codigo_barras": "7891991298421",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Cerv Eisenbahn Pilsen Unfiltered Ln 355 ml",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "02/01/2027",
+        "codigo_barras": "7898367984346",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Cerv Corona Cero Sunbrew Ln 330 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/01/2027",
+        "codigo_barras": "7891991304184",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Cerv Eisenbahn Pale Ale Ln 355 ml",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7898367980034",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
