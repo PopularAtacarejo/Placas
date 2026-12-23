@@ -30916,5 +30916,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:52:36",
+    "placa": 5,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Marilan Laminado Coco 300 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "02/01/2027",
+        "codigo_barras": "7896003740233",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc 3 De Maio Maizena 350 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/01/2027",
+        "codigo_barras": "7898008910192",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Maizena Capricche Leite 312 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "18/01/2027",
+        "codigo_barras": "7898657830919",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Biscoito Cocao Pajucara 600 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "12/01/2027",
+        "codigo_barras": "7896016431593",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
