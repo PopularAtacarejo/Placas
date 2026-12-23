@@ -30784,5 +30784,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:47:28",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bombom Ferrero Rocher T 8 100 g",
+        "preco": "32,98",
+        "unidade": "Unid.",
+        "validade_oferta": "12/01/2027",
+        "codigo_barras": "7861002900117",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Salgadinho Fandangos Queijo 105 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "18/01/2027",
+        "codigo_barras": "7892840822897",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Salg Elma Chips Fandangos Churrasco 35 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "18/01/2027",
+        "codigo_barras": "7892840822842",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Amendoim Japonês Yoki 120 g",
+        "preco": "5,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7891095911783",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
