@@ -31180,5 +31180,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:03:28",
+    "placa": 11,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Treloso Rech Brigadeiro 4 pts 480 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7896213006228",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Treloso Rech Morango 4 pts 480 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/01/2027",
+        "codigo_barras": "7896213006211",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Rech Bom De Bola Flocos 101 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7896004010823",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Rech Bom De Bola Morango 110 g",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "13/01/2027",
+        "codigo_barras": "7896004010809",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
