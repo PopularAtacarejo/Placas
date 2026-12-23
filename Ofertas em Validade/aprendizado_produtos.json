@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-17T15:29:23",
+  "atualizado_em": "2026-12-23T17:43:22",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -793,7 +793,7 @@
       "descricao": "Bisc Cr Cracker Vitarella Tostadinha 350 g",
       "unidade": "Unid.",
       "codigo_barras": "7896213006310",
-      "hits": 4,
+      "hits": 5,
       "aliases": [
         "bisc cr cracker vitarella crocks queijo 350g",
         "bisc cr cracker vitarella crocks queijo | massa:350g",
@@ -806,7 +806,7 @@
         "massa:350g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-05T12:14:55"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc cr cracker vitarella tostadinha | massa:350g": {
       "descricao": "Bisc Vitarella Delicita Salg Pizza 138g",
@@ -828,7 +828,8 @@
     "bisc vitarella delicita salg pizza | massa:138g": {
       "descricao": "Bisc Vitarella Delicita Salg Presunto 138 g",
       "unidade": "Unid.",
-      "hits": 3,
+      "codigo_barras": "7896213005368",
+      "hits": 4,
       "aliases": [
         "bisc vitarella delicita salg orig 138g",
         "bisc vitarella delicita salg orig | massa:138g",
@@ -842,7 +843,7 @@
         "massa:138g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-14T07:55:04"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc vitarella delicita salg orig | massa:138g": {
       "descricao": "Bisc Vitarella Delicita Salg Presunto 138g",
@@ -2222,7 +2223,7 @@
       "descricao": "Bisc Cream Cracker Capricche Trad 350 g",
       "unidade": "Unid.",
       "codigo_barras": "7898657830827",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "bisc cream cracker capricche trad 350 g",
         "bisc cream cracker capricche trad 350g",
@@ -2235,7 +2236,7 @@
         "massa:350g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc rosq vitamassa chocolate | massa:280g": {
       "descricao": "Bisc Rosq Vitamassa Chocolate 280 g",
@@ -2256,7 +2257,8 @@
     "biscoito arcor triunfo tortini trufa | massa:90g": {
       "descricao": "Biscoito Arcor Triunfo Tortini Trufa 90 g",
       "unidade": "Unid.",
-      "hits": 4,
+      "codigo_barras": "7896058257670",
+      "hits": 5,
       "aliases": [
         "biscoito arcor triunfo tortini trufa 90 g",
         "biscoito arcor triunfo tortini trufa 90g",
@@ -2267,7 +2269,7 @@
         "massa:90g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-10T16:52:41"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc wafer premium napolitano | massa:80g": {
       "descricao": "Bisc Wafer Premium Napolitano 80 g",
@@ -4192,10 +4194,10 @@
       "atualizado_em": "2026-12-17T15:29:23"
     },
     "bisc vitarella tortinhas morango | massa:140g": {
-      "descricao": "Bisc Treloso Rech Flocos 4 pts 480 g",
+      "descricao": "Bisc Vitarella Tortinhas Morango 140 g",
       "unidade": "Unid.",
-      "codigo_barras": "7896213006228",
-      "hits": 4,
+      "codigo_barras": "7896213005245",
+      "hits": 5,
       "aliases": [
         "bisc treloso rech flocos 4 pts 480 g",
         "bisc treloso rech flocos 4 pts | massa:480g",
@@ -4203,12 +4205,12 @@
         "bisc vitarella tortinhas morango 140g",
         "bisc vitarella tortinhas morango | massa:140g"
       ],
-      "descricao_base": "bisc treloso rech flocos 4 pts",
+      "descricao_base": "bisc vitarella tortinhas morango",
       "medidas": [
-        "massa:480g"
+        "massa:140g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-27T15:40:09"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc cookies vitarella original | massa:80g": {
       "descricao": "Bisc Cookies Vitarella Original 80 g",
@@ -4360,7 +4362,7 @@
       "descricao": "Bisc Piraque Rech Leite Malt. Black c/baun 85 g",
       "unidade": "Unid.",
       "codigo_barras": "7896024761620",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "bisc piraque rech leite malt black c baun 85 g",
         "bisc piraque rech leite malt black c baun 85g",
@@ -4371,7 +4373,7 @@
         "massa:85g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T15:19:08"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc pajucara wafer choc branco | massa:78g": {
       "descricao": "Bisc Pajucara Wafer Choc Branco 78 g",
@@ -7496,7 +7498,7 @@
       "descricao": "Bisc Club Social Presunto 141 g",
       "unidade": "Unid.",
       "codigo_barras": "7622210644534",
-      "hits": 5,
+      "hits": 6,
       "aliases": [
         "bisc club social presunto 141 g",
         "bisc club social presunto | massa:141g",
@@ -7509,7 +7511,7 @@
         "massa:141g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc amanteigado leite maltado vitamassa | massa:120g": {
       "descricao": "Bisc Amanteigado Leite Maltado Vitamassa 120 g",
@@ -7900,8 +7902,10 @@
     "bisc marilan amant coco | massa:280g": {
       "descricao": "Bisc Marilan Amant Coco 280 g",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "7896003738919",
+      "hits": 3,
       "aliases": [
+        "bisc marilan 280g amant coco",
         "bisc marilan amant coco 280 g",
         "bisc marilan amant coco 280g",
         "bisc marilan amant coco | massa:280g"
@@ -7911,7 +7915,7 @@
         "massa:280g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-22T14:46:18"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc cr cracker petyan trad | massa:350g": {
       "descricao": "Bisc Cr Cracker Vitarella Tostadinha 350 g",
@@ -8022,7 +8026,8 @@
     "bisc nescau cookies duo | massa:60g": {
       "descricao": "Bisc Nescau Cookies Duo 60 g",
       "unidade": "Unid.",
-      "hits": 3,
+      "codigo_barras": "7891000339558",
+      "hits": 4,
       "aliases": [
         "bisc nescau cookies duo 60 g",
         "bisc nescau cookies duo 60g",
@@ -8033,7 +8038,7 @@
         "massa:60g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T15:11:21"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc afa wafer maroto abacaxi | massa:26g": {
       "descricao": "Bolinho Ana Maria Chocolate 70 g",
@@ -8141,7 +8146,7 @@
       "descricao": "Bisc Treloso Rech Brigadeiro 4 pts 480 g",
       "unidade": "Unid.",
       "codigo_barras": "7896213006228",
-      "hits": 5,
+      "hits": 6,
       "aliases": [
         "bisc treloso clubinho morango 130 g",
         "bisc treloso clubinho morango | massa:130g",
@@ -8156,7 +8161,7 @@
         "massa:480g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bala fini marsh rech torcao | massa:80g": {
       "descricao": "Bala Fini Marsh.Rech. Torcao 80 g",
@@ -11798,7 +11803,7 @@
       "descricao": "Amendoim Japonês Yoki 120 g",
       "unidade": "Unid.",
       "codigo_barras": "7891095911783",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "amendoim japones yoki 120 g",
         "amendoim japones yoki 120g",
@@ -11809,7 +11814,7 @@
         "massa:120g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-06T17:31:58"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "salg elma chips fandangos queijo | massa:35g": {
       "descricao": "Salg Elma Chips Fandangos Queijo 35 g",
@@ -11976,7 +11981,8 @@
     "bombom ferrero rocher t 8 | massa:100g": {
       "descricao": "Bombom Ferrero Rocher T 8 100 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7861002900117",
+      "hits": 2,
       "aliases": [
         "bombom ferrero rocher t 8 100 g",
         "bombom ferrero rocher t 8 | massa:100g",
@@ -11987,7 +11993,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T15:00:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "balas mast hortela pindorama | massa:300g": {
       "descricao": "Balas Mast. Hortela Pindorama 300 g",
@@ -12104,7 +12110,8 @@
     "chicle arcor plutonita mord zumbi | massa:180g": {
       "descricao": "Chicle Arcor Plutonita Mord. Zumbi 180 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7891118026265",
+      "hits": 2,
       "aliases": [
         "chicle arcor plutonita mord zumbi 180 g",
         "chicle arcor plutonita mord zumbi 180g",
@@ -12115,7 +12122,7 @@
         "massa:180g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T15:00:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cheetos bola queijo suico | massa:33g": {
       "descricao": "Cheetos Bola Queijo Suíço 33 g",
@@ -12205,7 +12212,7 @@
       "descricao": "Bisc Rech Piraque Morango 76 g",
       "unidade": "Unid.",
       "codigo_barras": "7896024761293",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "bisc rech piraque morango 76 g",
         "bisc rech piraque morango 76g",
@@ -12216,12 +12223,13 @@
         "massa:76g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc rech piraque pretty | massa:76g": {
       "descricao": "Bisc Rech Piraque Pretty 76 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7896024761323",
+      "hits": 2,
       "aliases": [
         "bisc rech piraque pretty 76 g",
         "bisc rech piraque pretty 76g",
@@ -12232,7 +12240,7 @@
         "massa:76g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T15:11:21"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "biscoito arcor triunfo tortini chocolate | massa:90g": {
       "descricao": "Biscoito Arcor Triunfo Tortini Chocolate 90 g",
@@ -12571,7 +12579,8 @@
     "cerv budweiser zero ln | volume:330ml": {
       "descricao": "Cerv Budweiser Zero Ln 330 ml",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7891991298421",
+      "hits": 2,
       "aliases": [
         "cerv budweiser zero ln 330 ml",
         "cerv budweiser zero ln 330ml",
@@ -12582,7 +12591,7 @@
         "volume:330ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T16:05:19"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cerv itaipava lt un | volume:350ml": {
       "descricao": "Cerv Itaipava Lt Un 350 ml",
@@ -12652,7 +12661,8 @@
     "cerv eisenbahn pilsen unfiltered ln | volume:355ml": {
       "descricao": "Cerv Eisenbahn Pilsen Unfiltered Ln 355 ml",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7898367984346",
+      "hits": 2,
       "aliases": [
         "cerv eisenbahn pilsen unfiltered ln 355 ml",
         "cerv eisenbahn pilsen unfiltered ln 355ml",
@@ -12663,12 +12673,13 @@
         "volume:355ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T16:05:19"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cerv eisenbahn pale ale ln | volume:355ml": {
       "descricao": "Cerv Eisenbahn Pale Ale Ln 355 ml",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7898367980034",
+      "hits": 2,
       "aliases": [
         "cerv eisenbahn pale ale ln 355 ml",
         "cerv eisenbahn pale ale ln 355ml",
@@ -12679,7 +12690,7 @@
         "volume:355ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-17T16:05:19"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "toalha umed huggies suave refr | contagem:48un": {
       "descricao": "Fralda Desc.T.Da Monica Prem.Econ.G c/32",
@@ -16393,7 +16404,7 @@
       "descricao": "Suco Del Valle Limonada Lt 290 ml",
       "unidade": "Unid.",
       "codigo_barras": "7894900664003",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "suco del valle limonada lt 290 ml",
         "suco del valle limonada lt 290ml",
@@ -16404,7 +16415,7 @@
         "volume:290ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-27T15:40:09"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "suco del valle limonada pink lt | volume:290ml": {
       "descricao": "Suco Del Valle Limonada Pink Lt 290 ml",
@@ -16631,7 +16642,7 @@
       "descricao": "Doritos Ketchup 110 g",
       "unidade": "Unid.",
       "codigo_barras": "7892840823771",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "doritos ketchup 110 g",
         "doritos ketchup 110g",
@@ -16642,7 +16653,7 @@
         "massa:110g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-27T15:40:09"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "lays rustica classica | massa:62g": {
       "descricao": "Lays Rustica Clássica 62 g",
@@ -16803,7 +16814,7 @@
       "descricao": "Bisc Treloso Rech Brigadeiro 120 g",
       "unidade": "Unid.",
       "codigo_barras": "7896213005962",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc treloso rech brigadeiro 120 g",
         "bisc treloso rech brigadeiro 120g",
@@ -16814,7 +16825,7 @@
         "massa:120g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-27T15:40:09"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc maizena choco renat | massa:360g": {
       "descricao": "Bisc Marilan Cream Cracker Água Sal 300 g",
@@ -17180,22 +17191,23 @@
       "atualizado_em": "2026-07-27T15:40:09"
     },
     "bisc capricche wafer choc ao leite | massa:90g": {
-      "descricao": "Bisc Capricche Wafer Chocolate 80 g",
+      "descricao": "Bisc Capricche Wafer Choc Ao Leite 90 g",
       "unidade": "Unid.",
-      "codigo_barras": "7898657830322",
-      "hits": 1,
+      "codigo_barras": "7898954857671",
+      "hits": 2,
       "aliases": [
+        "bisc capricche wafer choc ao leite 90 g",
         "bisc capricche wafer choc ao leite 90g",
         "bisc capricche wafer choc ao leite | massa:90g",
         "bisc capricche wafer chocolate 80 g",
         "bisc capricche wafer chocolate | massa:80g"
       ],
-      "descricao_base": "bisc capricche wafer chocolate",
+      "descricao_base": "bisc capricche wafer choc ao leite",
       "medidas": [
-        "massa:80g"
+        "massa:90g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-27T15:40:09"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc capricche wafer chocolate | massa:80g": {
       "descricao": "Bisc Wafer Futurinhos Abacaxi - Un 80 g",
@@ -19146,7 +19158,7 @@
       "descricao": "Bisc Capricche Maizena Trad 312 g",
       "unidade": "Unid.",
       "codigo_barras": "7898657830902",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "bisc capricche maizena trad 312 g",
         "bisc capricche maizena trad 312g",
@@ -19157,7 +19169,7 @@
         "massa:312g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc capricche maizena choc | massa:312g": {
       "descricao": "Bisc Capricche Maizena Choc 312 g",
@@ -19299,7 +19311,7 @@
       "descricao": "Bisc Club Social Ceb c/sour 141 g",
       "unidade": "Unid.",
       "codigo_barras": "7622210568816",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "bisc club social ceb c sour 141 g",
         "bisc club social ceb c sour 141g",
@@ -19310,14 +19322,15 @@
         "massa:141g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc marilan pit stop rech peito peru | massa:91g": {
       "descricao": "Bisc Marilan Pit Stop Rech Peito Peru 91 g",
       "unidade": "Unid.",
       "codigo_barras": "7896003739664",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
+        "bisc marilan 91g pit stop rech peito peru",
         "bisc marilan pit stop rech peito peru 91 g",
         "bisc marilan pit stop rech peito peru 91g",
         "bisc marilan pit stop rech peito peru | massa:91g"
@@ -19327,7 +19340,7 @@
         "massa:91g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-09-08T17:06:06"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc treloso clubinho leite | massa:130g": {
       "descricao": "Bisc Treloso Clubinho Leite 130 g",
@@ -19520,7 +19533,7 @@
       "descricao": "Salg Elma Chips Fandangos Churrasco 35 g",
       "unidade": "Unid.",
       "codigo_barras": "7892840822842",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "salg elma chips fandangos churrasco 35 g",
         "salg elma chips fandangos churrasco 35g",
@@ -19531,7 +19544,7 @@
         "massa:35g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-31T17:00:20"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "balas mast pindorama iogurte | massa:300g": {
       "descricao": "Balas Mast Pindorama Iogurte 300 g",
@@ -19571,7 +19584,7 @@
       "descricao": "Batata Fries Coringa Bacon 40 g",
       "unidade": "Unid.",
       "codigo_barras": "7896481100055",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "batata fries coringa bacon 40 g",
         "batata fries coringa bacon 40g",
@@ -19582,7 +19595,7 @@
         "massa:40g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-31T17:00:20"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "maxmallows pistache | massa:150g": {
       "descricao": "Maxmallows Pistache 150 g",
@@ -19874,7 +19887,7 @@
       "descricao": "Bisc Waffer Look Itamaraty Doce De Leite 55 g",
       "unidade": "Unid.",
       "codigo_barras": "7891340303431",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc waffer look itamaraty doce de leite 55 g",
         "bisc waffer look itamaraty doce de leite 55g",
@@ -19885,7 +19898,7 @@
         "massa:55g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-05T12:14:55"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cookie chocolate maril | massa:60g": {
       "descricao": "Cookie Chocolate Maril 60 g",
@@ -19908,7 +19921,7 @@
       "descricao": "Pit Stop Maril. Snack Calabresa 60 gr",
       "unidade": "Unid.",
       "codigo_barras": "7896003740134",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "pit stop maril 60gr snack calabresa",
         "pit stop maril snack calabresa 60 gr",
@@ -19919,7 +19932,7 @@
         "massa:60g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-05T12:14:55"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cookie maril original | massa:60g": {
       "descricao": "Cookie Maril Original 60 g",
@@ -21998,7 +22011,7 @@
       "descricao": "Bisc Toddy Rech Morango/Chocolate 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7896071024433",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc toddy rech morango chocolate 100 g",
         "bisc toddy rech morango chocolate 100g",
@@ -22009,7 +22022,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T15:19:08"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "pao de mel bauducco especial | massa:180g": {
       "descricao": "Pão De Mel Bauducco Especial 180 g",
@@ -22725,7 +22738,7 @@
       "descricao": "Água De Coco Oq 300 ml",
       "unidade": "Unid.",
       "codigo_barras": "7898942775628",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "agua de coco oq 300 ml",
         "agua de coco oq 300ml",
@@ -22736,7 +22749,7 @@
         "volume:300ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-18T15:15:12"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cerv brahma malzbier lt | volume:350ml": {
       "descricao": "Cerv Brahma Malzbier Lt 350 ml",
@@ -23926,7 +23939,7 @@
       "descricao": "Bisc 3 De Maio Salitos Salame 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7898008910055",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc 3 de maio salitos salame 100 g",
         "bisc 3 de maio salitos salame 100g",
@@ -23937,7 +23950,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-09T14:08:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "beb lactea parmalat wheyfit baunilha | volume:250ml": {
       "descricao": "Beb Láctea Parmalat Wheyfit Baunilha 250 ml",
@@ -24078,7 +24091,7 @@
       "descricao": "Bisc 3 De Maio Salitos Queijo 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7898008910048",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc 3 de maio salitos queijo 100 g",
         "bisc 3 de maio salitos queijo 100g",
@@ -24089,7 +24102,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-09T14:08:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc skin doce chocolate | massa:350g": {
       "descricao": "Bisc Skin Doce Chocolate 350 g",
@@ -24385,7 +24398,7 @@
       "descricao": "Bisc Marilan Pit Stop Original 137 g",
       "unidade": "Unid.",
       "codigo_barras": "7896003739404",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "bisc marilan 137g pit stop original",
         "bisc marilan pit stop original 137 g",
@@ -24396,7 +24409,7 @@
         "massa:137g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-17T15:29:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "bisc marilan pit stop pao na chapa | massa:137g": {
       "descricao": "Bisc Marilan Pit Stop Pão Na Chapa 137 g",
@@ -24419,7 +24432,7 @@
       "descricao": "Chicle Arcor Plutonita Gelo 180 g",
       "unidade": "Unid.",
       "codigo_barras": "7891118011056",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "chicle arcor plutonita gelo 180 g",
         "chicle arcor plutonita gelo 180g",
@@ -24430,7 +24443,7 @@
         "massa:180g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-17T15:29:23"
+      "atualizado_em": "2026-12-23T17:43:22"
     },
     "cx bombom trento momentos | massa:168g": {
       "descricao": "Cx Bombom Trento Momentos 168 g",
@@ -24465,6 +24478,669 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-12-17T15:29:23"
+    },
+    "salgadinho fandangos queijo | massa:105g": {
+      "descricao": "Salgadinho Fandangos Queijo 105 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7892840822897",
+      "hits": 1,
+      "aliases": [
+        "salgadinho fandangos queijo 105 g",
+        "salgadinho fandangos queijo 105g",
+        "salgadinho fandangos queijo | massa:105g"
+      ],
+      "descricao_base": "salgadinho fandangos queijo",
+      "medidas": [
+        "massa:105g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bombom ferrero rocher t 12 | massa:150g": {
+      "descricao": "Bombom Ferrero Rocher T 12 150 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898024396994",
+      "hits": 1,
+      "aliases": [
+        "bombom ferrero rocher t 12 150 g",
+        "bombom ferrero rocher t 12 | massa:150g",
+        "bombom ferrero rocher t12 150g"
+      ],
+      "descricao_base": "bombom ferrero rocher t 12",
+      "medidas": [
+        "massa:150g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "ioio mix morango | massa:41.9g": {
+      "descricao": "Ioio Mix Morango 41,9 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7899970404153",
+      "hits": 1,
+      "aliases": [
+        "ioio mix morango 41 9 g",
+        "ioio mix morango 41 9g",
+        "ioio mix morango | massa:41.9g"
+      ],
+      "descricao_base": "ioio mix morango",
+      "medidas": [
+        "massa:41.9g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "barra choc suflair ao leite areado | massa:80g": {
+      "descricao": "Barra Choc Suflair Ao Leite Areado 80 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891000329856",
+      "hits": 1,
+      "aliases": [
+        "barra choc suflair ao leite areado 80 g",
+        "barra choc suflair ao leite areado 80g",
+        "barra choc suflair ao leite areado | massa:80g"
+      ],
+      "descricao_base": "barra choc suflair ao leite areado",
+      "medidas": [
+        "massa:80g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "ferrero rocher t 4 | massa:50g": {
+      "descricao": "Ferrero Rocher T-4 50 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898024397861",
+      "hits": 1,
+      "aliases": [
+        "ferrero rocher t 4 50 g",
+        "ferrero rocher t 4 50g",
+        "ferrero rocher t 4 | massa:50g"
+      ],
+      "descricao_base": "ferrero rocher t 4",
+      "medidas": [
+        "massa:50g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "salg pingo bacon | massa:76g": {
+      "descricao": "Salg. Pingo Bacon 76 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7892840825256",
+      "hits": 1,
+      "aliases": [
+        "salg pingo bacon 76 g",
+        "salg pingo bacon 76g",
+        "salg pingo bacon | massa:76g"
+      ],
+      "descricao_base": "salg pingo bacon",
+      "medidas": [
+        "massa:76g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc marilan cream cracker integral | massa:335g": {
+      "descricao": "Bisc Marilan Cream Cracker Integral 335 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896003740196",
+      "hits": 1,
+      "aliases": [
+        "bisc marilan 335g cream cracker integral",
+        "bisc marilan cream cracker integral 335 g",
+        "bisc marilan cream cracker integral | massa:335g"
+      ],
+      "descricao_base": "bisc marilan cream cracker integral",
+      "medidas": [
+        "massa:335g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc capricche maria leite | massa:312g": {
+      "descricao": "Bisc Capricche Maria Leite 312 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898657831015",
+      "hits": 1,
+      "aliases": [
+        "bisc capricche maria leite 312 g",
+        "bisc capricche maria leite 312g",
+        "bisc capricche maria leite | massa:312g"
+      ],
+      "descricao_base": "bisc capricche maria leite",
+      "medidas": [
+        "massa:312g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc marilan laminado coco | massa:300g": {
+      "descricao": "Bisc Marilan Laminado Coco 300 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896003740233",
+      "hits": 1,
+      "aliases": [
+        "bisc marilan 300g laminado coco",
+        "bisc marilan laminado coco 300 g",
+        "bisc marilan laminado coco | massa:300g"
+      ],
+      "descricao_base": "bisc marilan laminado coco",
+      "medidas": [
+        "massa:300g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc 3 de maio maizena | massa:350g": {
+      "descricao": "Bisc 3 De Maio Maizena 350 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898008910192",
+      "hits": 1,
+      "aliases": [
+        "bisc 3 de maio maizena 350 g",
+        "bisc 3 de maio maizena 350g",
+        "bisc 3 de maio maizena | massa:350g"
+      ],
+      "descricao_base": "bisc 3 de maio maizena",
+      "medidas": [
+        "massa:350g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc maizena capricche leite | massa:312g": {
+      "descricao": "Bisc Maizena Capricche Leite 312 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898657830919",
+      "hits": 1,
+      "aliases": [
+        "bisc maizena capricche leite 312 g",
+        "bisc maizena capricche leite 312g",
+        "bisc maizena capricche leite | massa:312g"
+      ],
+      "descricao_base": "bisc maizena capricche leite",
+      "medidas": [
+        "massa:312g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "biscoito cocao pajucara | massa:600g": {
+      "descricao": "Biscoito Cocao Pajucara 600 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896016431593",
+      "hits": 1,
+      "aliases": [
+        "biscoito cocao pajucara 600 g",
+        "biscoito cocao pajucara 600g",
+        "biscoito cocao pajucara | massa:600g"
+      ],
+      "descricao_base": "biscoito cocao pajucara",
+      "medidas": [
+        "massa:600g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc 3 de maio salitos trad | massa:100g": {
+      "descricao": "Bisc 3 De Maio Salitos Trad 100 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898008910062",
+      "hits": 1,
+      "aliases": [
+        "bisc 3 de maio salitos trad 100 g",
+        "bisc 3 de maio salitos trad 100g",
+        "bisc 3 de maio salitos trad | massa:100g"
+      ],
+      "descricao_base": "bisc 3 de maio salitos trad",
+      "medidas": [
+        "massa:100g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "petisco pit stop cebola e salsa | massa:60g": {
+      "descricao": "Petisco Pit Stop Cebola e Salsa 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896003739596",
+      "hits": 1,
+      "aliases": [
+        "petisco pit stop cebola e salsa 60 g",
+        "petisco pit stop cebola e salsa 60g",
+        "petisco pit stop cebola e salsa | massa:60g"
+      ],
+      "descricao_base": "petisco pit stop cebola e salsa",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "pit stop marilan snack churrasxo | massa:60g": {
+      "descricao": "Pit Stop Marilan Snack Churrasxo 60 gr",
+      "unidade": "Unid.",
+      "codigo_barras": "7896003740110",
+      "hits": 1,
+      "aliases": [
+        "pit stop marilan snack churrasxo 60 gr",
+        "pit stop marilan snack churrasxo 60gr",
+        "pit stop marilan snack churrasxo | massa:60g"
+      ],
+      "descricao_base": "pit stop marilan snack churrasxo",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "pit stop maril snack queijo nacho | massa:60g": {
+      "descricao": "Pit Stop Maril Snack Queijo Nacho 60 gr",
+      "unidade": "Unid.",
+      "codigo_barras": "7896003740127",
+      "hits": 1,
+      "aliases": [
+        "pit stop maril 60gr snack queijo nacho",
+        "pit stop maril snack queijo nacho 60 gr",
+        "pit stop maril snack queijo nacho | massa:60g"
+      ],
+      "descricao_base": "pit stop maril snack queijo nacho",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc bauducco wafer maxi pistache | massa:104g": {
+      "descricao": "Bisc Bauducco Wafer Maxi Pistache 104 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891962075792",
+      "hits": 1,
+      "aliases": [
+        "bisc bauducco wafer maxi pistache 104 g",
+        "bisc bauducco wafer maxi pistache 104g",
+        "bisc bauducco wafer maxi pistache | massa:104g"
+      ],
+      "descricao_base": "bisc bauducco wafer maxi pistache",
+      "medidas": [
+        "massa:104g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc chokolot vitamas mais choc branco | massa:65g": {
+      "descricao": "Bisc Chokolot Vitamas Mais Choc. Branco 65 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7897353902104",
+      "hits": 1,
+      "aliases": [
+        "bisc chokolot vitamas 65g mais choc branco",
+        "bisc chokolot vitamas mais choc branco 65 g",
+        "bisc chokolot vitamas mais choc branco | massa:65g"
+      ],
+      "descricao_base": "bisc chokolot vitamas mais choc branco",
+      "medidas": [
+        "massa:65g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc treloso rech morango 4 pts | massa:480g": {
+      "descricao": "Bisc Treloso Rech Morango 4 pts 480 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896213006211",
+      "hits": 1,
+      "aliases": [
+        "bisc treloso rech morango 4 pts 480 g",
+        "bisc treloso rech morango 4 pts | massa:480g",
+        "bisc treloso rech morango 4pts 480g"
+      ],
+      "descricao_base": "bisc treloso rech morango 4 pts",
+      "medidas": [
+        "massa:480g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc rech bom de bola flocos | massa:101g": {
+      "descricao": "Bisc Rech Bom De Bola Flocos 101 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896004010823",
+      "hits": 1,
+      "aliases": [
+        "bisc rech bom de bola flocos 101 g",
+        "bisc rech bom de bola flocos 101g",
+        "bisc rech bom de bola flocos | massa:101g"
+      ],
+      "descricao_base": "bisc rech bom de bola flocos",
+      "medidas": [
+        "massa:101g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc rech bom de bola morango | massa:110g": {
+      "descricao": "Bisc Rech Bom De Bola Morango 110 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896004010809",
+      "hits": 1,
+      "aliases": [
+        "bisc rech bom de bola morango 110 g",
+        "bisc rech bom de bola morango 110g",
+        "bisc rech bom de bola morango | massa:110g"
+      ],
+      "descricao_base": "bisc rech bom de bola morango",
+      "medidas": [
+        "massa:110g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "biscoito arcor triunfo tortini morango | massa:90g": {
+      "descricao": "Biscoito Arcor Triunfo Tortini Morango 90 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896058257663",
+      "hits": 1,
+      "aliases": [
+        "biscoito arcor triunfo tortini morango 90 g",
+        "biscoito arcor triunfo tortini morango 90g",
+        "biscoito arcor triunfo tortini morango | massa:90g"
+      ],
+      "descricao_base": "biscoito arcor triunfo tortini morango",
+      "medidas": [
+        "massa:90g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc nestle cookies prestigio | massa:60g": {
+      "descricao": "Bisc Nestlé Cookies Prestigio 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891000339237",
+      "hits": 1,
+      "aliases": [
+        "bisc nestle cookies prestigio 60 g",
+        "bisc nestle cookies prestigio 60g",
+        "bisc nestle cookies prestigio | massa:60g"
+      ],
+      "descricao_base": "bisc nestle cookies prestigio",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "bisc wafer futurinhos morango | massa:28g": {
+      "descricao": "Bisc Wafer Futurinhos Morango 28 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898657832333",
+      "hits": 1,
+      "aliases": [
+        "bisc wafer futurinhos morango 28 g",
+        "bisc wafer futurinhos morango 28g",
+        "bisc wafer futurinhos morango | massa:28g"
+      ],
+      "descricao_base": "bisc wafer futurinhos morango",
+      "medidas": [
+        "massa:28g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "beb mista maratinho abacaxi | volume:200ml": {
+      "descricao": "Beb Mista Maratinho Abacaxi 200 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898378180966",
+      "hits": 1,
+      "aliases": [
+        "beb mista maratinho abacaxi 200 ml",
+        "beb mista maratinho abacaxi 200ml",
+        "beb mista maratinho abacaxi | volume:200ml"
+      ],
+      "descricao_base": "beb mista maratinho abacaxi",
+      "medidas": [
+        "volume:200ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "suco marata integral 100 laranja | volume:1000ml": {
+      "descricao": "Suco Maratá Integral 100% Laranja 1 l",
+      "unidade": "Unid.",
+      "codigo_barras": "7898378180904",
+      "hits": 1,
+      "aliases": [
+        "suco marata integral 100 laranja 1 l",
+        "suco marata integral 100 laranja 1l",
+        "suco marata integral 100 laranja | volume:1000ml"
+      ],
+      "descricao_base": "suco marata integral 100 laranja",
+      "medidas": [
+        "volume:1000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "suco del valle 100 laranja tp | volume:1000ml": {
+      "descricao": "Suco Del Valle 100% Laranja Tp 1 lt",
+      "unidade": "Unid.",
+      "codigo_barras": "7894900610017",
+      "hits": 1,
+      "aliases": [
+        "suco del valle 100 laranja tp 1 lt",
+        "suco del valle 100 laranja tp 1lt",
+        "suco del valle 100 laranja tp | volume:1000ml"
+      ],
+      "descricao_base": "suco del valle 100 laranja tp",
+      "medidas": [
+        "volume:1000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cha leao ice tea cf lim pet | volume:1000ml": {
+      "descricao": "Chá Leão Ice Tea Cf Lim Pet 1 l",
+      "unidade": "Unid.",
+      "codigo_barras": "7891098040985",
+      "hits": 1,
+      "aliases": [
+        "cha leao ice tea 1l cf lim pet",
+        "cha leao ice tea cf lim pet 1 l",
+        "cha leao ice tea cf lim pet | volume:1000ml"
+      ],
+      "descricao_base": "cha leao ice tea cf lim pet",
+      "medidas": [
+        "volume:1000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "suco misto uva/maca oq | volume:1000ml": {
+      "descricao": "Suco Misto Uva/Maçã Oq 1 l",
+      "unidade": "Unid.",
+      "codigo_barras": "7898942775383",
+      "hits": 1,
+      "aliases": [
+        "suco misto uva maca oq 1 l",
+        "suco misto uva maca oq 1l",
+        "suco misto uva/maca oq | volume:1000ml"
+      ],
+      "descricao_base": "suco misto uva/maca oq",
+      "medidas": [
+        "volume:1000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "agua de coco mais frutas vermelhas | volume:200ml": {
+      "descricao": "Água De Coco Mais Frutas Vermelhas 200 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7896004402116",
+      "hits": 1,
+      "aliases": [
+        "agua de coco mais frutas vermelhas 200 ml",
+        "agua de coco mais frutas vermelhas 200ml",
+        "agua de coco mais frutas vermelhas | volume:200ml"
+      ],
+      "descricao_base": "agua de coco mais frutas vermelhas",
+      "medidas": [
+        "volume:200ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "beb isotonico tnt tang | volume:500ml": {
+      "descricao": "Beb Isotonico Tnt Tang 500 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898377661732",
+      "hits": 1,
+      "aliases": [
+        "beb isotonico tnt tang 500 ml",
+        "beb isotonico tnt tang 500ml",
+        "beb isotonico tnt tang | volume:500ml"
+      ],
+      "descricao_base": "beb isotonico tnt tang",
+      "medidas": [
+        "volume:500ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "beb isotonico tnt uva | volume:500ml": {
+      "descricao": "Beb Isotonico Tnt Uva 500 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898377661756",
+      "hits": 1,
+      "aliases": [
+        "beb isotonico tnt uva 500 ml",
+        "beb isotonico tnt uva 500ml",
+        "beb isotonico tnt uva | volume:500ml"
+      ],
+      "descricao_base": "beb isotonico tnt uva",
+      "medidas": [
+        "volume:500ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv antarctica subzero lt | volume:350ml": {
+      "descricao": "Cerv Antarctica Subzero Lt 350 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991010023",
+      "hits": 1,
+      "aliases": [
+        "cerv antarctica subzero lt 350 ml",
+        "cerv antarctica subzero lt 350ml",
+        "cerv antarctica subzero lt | volume:350ml"
+      ],
+      "descricao_base": "cerv antarctica subzero lt",
+      "medidas": [
+        "volume:350ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv skol zero sleek lt | volume:350ml": {
+      "descricao": "Cerv Skol Zero Sleek Lt 350 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991308274",
+      "hits": 1,
+      "aliases": [
+        "cerv skol zero sleek lt 350 ml",
+        "cerv skol zero sleek lt 350ml",
+        "cerv skol zero sleek lt | volume:350ml"
+      ],
+      "descricao_base": "cerv skol zero sleek lt",
+      "medidas": [
+        "volume:350ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv brahma duplo malte lt | volume:350ml": {
+      "descricao": "Cerv Brahma Duplo Malte Lt 350 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991294942",
+      "hits": 1,
+      "aliases": [
+        "cerv brahma duplo malte lt 350 ml",
+        "cerv brahma duplo malte lt 350ml",
+        "cerv brahma duplo malte lt | volume:350ml"
+      ],
+      "descricao_base": "cerv brahma duplo malte lt",
+      "medidas": [
+        "volume:350ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv brahma malzbier ln | volume:355ml": {
+      "descricao": "Cerv Brahma Malzbier Ln 355 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891149040308",
+      "hits": 1,
+      "aliases": [
+        "cerv brahma malzbier ln 355 ml",
+        "cerv brahma malzbier ln 355ml",
+        "cerv brahma malzbier ln | volume:355ml"
+      ],
+      "descricao_base": "cerv brahma malzbier ln",
+      "medidas": [
+        "volume:355ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv corona cero sunbrew ln | volume:330ml": {
+      "descricao": "Cerv Corona Cero Sunbrew Ln 330 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991304184",
+      "hits": 1,
+      "aliases": [
+        "cerv corona cero sunbrew ln 330 ml",
+        "cerv corona cero sunbrew ln 330ml",
+        "cerv corona cero sunbrew ln | volume:330ml"
+      ],
+      "descricao_base": "cerv corona cero sunbrew ln",
+      "medidas": [
+        "volume:330ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv coronita extra ln | volume:210ml": {
+      "descricao": "Cerv Coronita Extra Ln 210 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891149108749",
+      "hits": 1,
+      "aliases": [
+        "cerv coronita extra ln 210 ml",
+        "cerv coronita extra ln 210ml",
+        "cerv coronita extra ln | volume:210ml"
+      ],
+      "descricao_base": "cerv coronita extra ln",
+      "medidas": [
+        "volume:210ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "cerv spaten one way | volume:600ml": {
+      "descricao": "Cerv Spaten One Way 600 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891991297547",
+      "hits": 1,
+      "aliases": [
+        "cerv spaten one way 600 ml",
+        "cerv spaten one way 600ml",
+        "cerv spaten one way | volume:600ml"
+      ],
+      "descricao_base": "cerv spaten one way",
+      "medidas": [
+        "volume:600ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-23T17:43:22"
     }
   }
 }
