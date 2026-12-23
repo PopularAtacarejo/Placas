@@ -31312,5 +31312,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "18:08:44",
+    "placa": 14,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Bisc Wafer Futurinhos Morango 28 g",
+        "preco": "0,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7898657832333",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Capricche Maizena Trad 312 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "16/01/2027",
+        "codigo_barras": "7898657830902",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Beb Mista Maratinho Abacaxi 200 ml",
+        "preco": "1,98",
+        "unidade": "Unid.",
+        "validade_oferta": "02/01/2027",
+        "codigo_barras": "7898378180966",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Suco Maratá Integral 100% Laranja 1 l",
+        "preco": "12,98",
+        "unidade": "Unid.",
+        "validade_oferta": "03/01/2027",
+        "codigo_barras": "7898378180904",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
