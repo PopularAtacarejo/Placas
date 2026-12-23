@@ -30872,5 +30872,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "23/12/2026",
+    "hora": "17:50:50",
+    "placa": 4,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Salg. Pingo Bacon 76 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "29/01/2027",
+        "codigo_barras": "7892840825256",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Bisc Cream Cracker Capricche Trad 350 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/01/2027",
+        "codigo_barras": "7898657830827",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Bisc Marilan Cream Cracker Integral 335 g",
+        "preco": "5,98",
+        "unidade": "Unid.",
+        "validade_oferta": "21/01/2027",
+        "codigo_barras": "7896003740196",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Bisc Capricche Maria Leite 312 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7898657831015",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
