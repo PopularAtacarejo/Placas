@@ -38726,5 +38726,21 @@
     "produto": "Panettone Arcor Premium Trufa 430g",
     "preco": "30,98",
     "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-24",
+    "horario": "15:40:18",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Arcor Premium diversos 430g",
+    "preco": "30,98",
+    "validade_oferta_ate": "24/12/2026"
+  },
+  {
+    "data": "2026-12-24",
+    "horario": "15:40:18",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo diversos 400g",
+    "preco": "22,98",
+    "validade_oferta_ate": "24/12/2026"
   }
 ]
