@@ -31690,5 +31690,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:12:08",
+    "placa": 4,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Gelatina Royal Sem Sabor 24 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7893333229001",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Choc Granul Dori Color. 120 g",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7896058599923",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Cereal Sucrilhos Ovomaltine 90 g",
+        "preco": "4,48",
+        "unidade": "Unid.",
+        "validade_oferta": "21/01/2027",
+        "codigo_barras": "7896004011615",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Açúcar Rosa Mavalerio 300 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "25/01/2027",
+        "codigo_barras": "7896072696639",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
