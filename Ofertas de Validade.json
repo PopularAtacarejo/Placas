@@ -31646,5 +31646,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:10:35",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Leite Uht Piracanjuba Semidesnt Tp 1 l",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "12/01/2027",
+        "codigo_barras": "7898215151760",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Creme Chantilly Piracanjuba 200 g",
+        "preco": "5,48",
+        "unidade": "Unid.",
+        "validade_oferta": "12/01/2027",
+        "codigo_barras": "7898215152170",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Comp Lácteo De Soro De Leite Leitesol 400 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "14/01/2027",
+        "codigo_barras": "7896048706225",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Creme De Arroz Coringa 200 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7896481192043",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
