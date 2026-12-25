@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-23T17:43:22",
+  "atualizado_em": "2026-12-25T16:04:25",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -1991,9 +1991,10 @@
       "atualizado_em": "2026-04-27T14:52:36"
     },
     "azeitona marata verde gordal c/caroco | massa:230g": {
-      "descricao": "Azeitona Marata Verde Gordal c/caroço 230 g",
+      "descricao": "Azeitona Maratá Verde Gordal c/caroço 230 g",
       "unidade": "Unid.",
-      "hits": 1,
+      "codigo_barras": "7898617582476",
+      "hits": 2,
       "aliases": [
         "azeitona marata verde gordal c caroco 230 g",
         "azeitona marata verde gordal c caroco 230g",
@@ -2004,7 +2005,7 @@
         "massa:230g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-04-27T14:52:36"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "azeite de oliva extravirgem sabor pimenta vermelha paganini | volume:250ml": {
       "descricao": "Azeite De Oliva Extravirgem Sabor Pimenta Vermelha Paganini 250 ml",
@@ -2076,7 +2077,7 @@
       "descricao": "Caldo Maggi Carne 57 g",
       "unidade": "Unid.",
       "codigo_barras": "7891000250150",
-      "hits": 5,
+      "hits": 6,
       "aliases": [
         "caldo maggi carne 57 g",
         "caldo maggi carne 57g",
@@ -2087,7 +2088,7 @@
         "massa:57g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T14:36:18"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "colorifico kitano | massa:400g": {
       "descricao": "Colorifico Kitano 400 g",
@@ -6337,7 +6338,8 @@
     "maionese liza trad caseira sache | massa:400g": {
       "descricao": "Maionese Liza Trad.Caseira Sache 400 g",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "7896036000427",
+      "hits": 3,
       "aliases": [
         "maionese liza trad caseira sache 400 g",
         "maionese liza trad caseira sache 400g",
@@ -6348,7 +6350,7 @@
         "massa:400g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-05-29T17:45:38"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "temp liq caseiro pindorama amac carne | volume:500ml": {
       "descricao": "Temp Liq Caseiro Pindorama Amac Carne 500 ml",
@@ -10765,7 +10767,7 @@
       "descricao": "Creme De Arroz Coringa 200 g",
       "unidade": "Unid.",
       "codigo_barras": "7896481192043",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "creme de arroz coringa 200 g",
         "creme de arroz coringa 200g",
@@ -10776,7 +10778,7 @@
         "massa:200g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T14:36:18"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "leite po piracanjuba int lt | massa:380g": {
       "descricao": "Leite Pó Piracanjuba Int. Lt 380 g",
@@ -10926,7 +10928,8 @@
     "mist p/bolo apti baunilha | massa:400g": {
       "descricao": "Mist P/Bolo Apti Baunilha 400 g",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "7896327511335",
+      "hits": 3,
       "aliases": [
         "mist p bolo apti baunilha 400 g",
         "mist p bolo apti baunilha 400g",
@@ -10937,7 +10940,7 @@
         "massa:400g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-06-16T17:48:35"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "mist p/bolo dr oetker brigadeiro | massa:300g": {
       "descricao": "Mist P/Bolo Dr.Oetker Brigadeiro 300 g",
@@ -15864,7 +15867,7 @@
       "descricao": "Temp Maratá Frango 60 g",
       "unidade": "Unid.",
       "codigo_barras": "7898932426561",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "temp marata frango 60 g",
         "temp marata frango 60g",
@@ -15875,7 +15878,7 @@
         "massa:60g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-07-25T09:50:20"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "miojo nissin yakissoba ufo tomate | massa:95g": {
       "descricao": "Miojo Nissin Yakissoba Ufo Tomate 95 g",
@@ -17915,7 +17918,7 @@
       "descricao": "Caldo Maggi Galinha Menos Sódio 57 g",
       "unidade": "Unid.",
       "codigo_barras": "7891000253540",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "caldo maggi galinha menos sodio 57 g",
         "caldo maggi galinha menos sodio 57g",
@@ -17926,7 +17929,7 @@
         "massa:57g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-08-26T10:35:02"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "azeite oliva andorinha vintage e v | volume:500ml": {
       "descricao": "Azeite Oliva Andorinha Vintage E.V 500 ml",
@@ -20467,7 +20470,7 @@
       "descricao": "Queijo Parm Ralado Faixa Azul Vigor 50 g",
       "unidade": "Unid.",
       "codigo_barras": "7891999960054",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "queijo parm ralado faixa azul vigor 50 g",
         "queijo parm ralado faixa azul vigor 50g",
@@ -20478,7 +20481,7 @@
         "massa:50g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-07T16:07:52"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "pimenta pico de gallo gonzalo | massa:280g": {
       "descricao": "Pimenta Pico De Gallo Gonzalo 280 g",
@@ -21450,7 +21453,7 @@
       "descricao": "Leite Ninho Uht Semidesnat A 2 Vit 1 l",
       "unidade": "Unid.",
       "codigo_barras": "7898215157908",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "leite ninho uht 1l semidesnat a2 vit",
         "leite ninho uht semidesnat a 2 vit 1 l",
@@ -21461,7 +21464,7 @@
         "volume:1000ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T14:36:18"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "nutella creme de avela c/cacau | massa:650g": {
       "descricao": "Nutella Creme De Avelã c/cacau 650 g",
@@ -21603,7 +21606,7 @@
       "descricao": "Leite Uht Piracanjuba Semidesnt Tp 1 l",
       "unidade": "Unid.",
       "codigo_barras": "7898215151760",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "leite uht piracanjuba 1l semidesnt tp",
         "leite uht piracanjuba semidesnt tp 1 l",
@@ -21614,7 +21617,7 @@
         "volume:1000ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T14:36:18"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "leite uht molico desn zl vit | volume:1000ml": {
       "descricao": "Leite Uht Molico Desn Zl Vit 1 l",
@@ -23193,7 +23196,7 @@
       "descricao": "Temp Misto Dona Clara s/cominho 100 g",
       "unidade": "Unid.",
       "codigo_barras": "7896490288904",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "temp misto dona clara s cominho 100 g",
         "temp misto dona clara s cominho 100g",
@@ -23204,7 +23207,7 @@
         "massa:100g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-11-28T11:35:49"
+      "atualizado_em": "2026-12-25T16:04:25"
     },
     "mostarda tambau | massa:3200g": {
       "descricao": "Mostarda Tambau 3,2 kg",
@@ -25141,6 +25144,635 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-12-23T17:43:22"
+    },
+    "achoc em po nescau sc | massa:550g": {
+      "descricao": "Achoc Em Pó Nescau Sc 550 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891000338087",
+      "hits": 1,
+      "aliases": [
+        "achoc em po nescau sc 550 g",
+        "achoc em po nescau sc 550g",
+        "achoc em po nescau sc | massa:550g"
+      ],
+      "descricao_base": "achoc em po nescau sc",
+      "medidas": [
+        "massa:550g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "mucilon mucininho cereal leite | massa:560g": {
+      "descricao": "Mucilon Mucininho Cereal Leite 560 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891000470251",
+      "hits": 1,
+      "aliases": [
+        "mucilon mucininho cereal leite 560 g",
+        "mucilon mucininho cereal leite 560g",
+        "mucilon mucininho cereal leite | massa:560g"
+      ],
+      "descricao_base": "mucilon mucininho cereal leite",
+      "medidas": [
+        "massa:560g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "terere tradicional leao | massa:500g": {
+      "descricao": "Terere Tradicional Leão 500 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891098042514",
+      "hits": 1,
+      "aliases": [
+        "terere tradicional leao 500 g",
+        "terere tradicional leao 500g",
+        "terere tradicional leao | massa:500g"
+      ],
+      "descricao_base": "terere tradicional leao",
+      "medidas": [
+        "massa:500g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "leite ninho uht integral vit | volume:1000ml": {
+      "descricao": "Leite Ninho Uht Integral Vit 1 l",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215157403",
+      "hits": 1,
+      "aliases": [
+        "leite ninho uht 1l integral vit",
+        "leite ninho uht integral vit 1 l",
+        "leite ninho uht integral vit | volume:1000ml"
+      ],
+      "descricao_base": "leite ninho uht integral vit",
+      "medidas": [
+        "volume:1000ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "aveia em flocos finos apti | massa:150g": {
+      "descricao": "Aveia Em Flocos Finos Apti 150 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896327501879",
+      "hits": 1,
+      "aliases": [
+        "aveia em flocos finos apti 150 g",
+        "aveia em flocos finos apti 150g",
+        "aveia em flocos finos apti | massa:150g"
+      ],
+      "descricao_base": "aveia em flocos finos apti",
+      "medidas": [
+        "massa:150g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "mist p/bolo bom leite coco | massa:400g": {
+      "descricao": "Mist P/Bolo Bom Leite Coco 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898118392949",
+      "hits": 1,
+      "aliases": [
+        "mist p bolo bom leite coco 400 g",
+        "mist p bolo bom leite coco 400g",
+        "mist p/bolo bom leite coco | massa:400g"
+      ],
+      "descricao_base": "mist p/bolo bom leite coco",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "cha leao func relaxa | massa:16g": {
+      "descricao": "Chá Leão Func Relaxa 16 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891098041746",
+      "hits": 1,
+      "aliases": [
+        "cha leao func relaxa 16 g",
+        "cha leao func relaxa 16g",
+        "cha leao func relaxa | massa:16g"
+      ],
+      "descricao_base": "cha leao func relaxa",
+      "medidas": [
+        "massa:16g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "creme chantilly piracanjuba | massa:200g": {
+      "descricao": "Creme Chantilly Piracanjuba 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215152170",
+      "hits": 1,
+      "aliases": [
+        "creme chantilly piracanjuba 200 g",
+        "creme chantilly piracanjuba 200g",
+        "creme chantilly piracanjuba | massa:200g"
+      ],
+      "descricao_base": "creme chantilly piracanjuba",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "comp lacteo de soro de leite leitesol | massa:400g": {
+      "descricao": "Comp Lácteo De Soro De Leite Leitesol 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896048706225",
+      "hits": 1,
+      "aliases": [
+        "comp lacteo de soro de leite leitesol 400 g",
+        "comp lacteo de soro de leite leitesol 400g",
+        "comp lacteo de soro de leite leitesol | massa:400g"
+      ],
+      "descricao_base": "comp lacteo de soro de leite leitesol",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "gelatina royal sem sabor | massa:24g": {
+      "descricao": "Gelatina Royal Sem Sabor 24 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7893333229001",
+      "hits": 1,
+      "aliases": [
+        "gelatina royal sem sabor 24 g",
+        "gelatina royal sem sabor 24g",
+        "gelatina royal sem sabor | massa:24g"
+      ],
+      "descricao_base": "gelatina royal sem sabor",
+      "medidas": [
+        "massa:24g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "choc granul dori color | massa:120g": {
+      "descricao": "Choc Granul Dori Color. 120 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896058599923",
+      "hits": 1,
+      "aliases": [
+        "choc granul dori color 120 g",
+        "choc granul dori color 120g",
+        "choc granul dori color | massa:120g"
+      ],
+      "descricao_base": "choc granul dori color",
+      "medidas": [
+        "massa:120g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "cereal sucrilhos ovomaltine | massa:90g": {
+      "descricao": "Cereal Sucrilhos Ovomaltine 90 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896004011615",
+      "hits": 1,
+      "aliases": [
+        "cereal sucrilhos ovomaltine 90 g",
+        "cereal sucrilhos ovomaltine 90g",
+        "cereal sucrilhos ovomaltine | massa:90g"
+      ],
+      "descricao_base": "cereal sucrilhos ovomaltine",
+      "medidas": [
+        "massa:90g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "acucar rosa mavalerio | massa:300g": {
+      "descricao": "Açúcar Rosa Mavalerio 300 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896072696639",
+      "hits": 1,
+      "aliases": [
+        "acucar rosa mavalerio 300 g",
+        "acucar rosa mavalerio 300g",
+        "acucar rosa mavalerio | massa:300g"
+      ],
+      "descricao_base": "acucar rosa mavalerio",
+      "medidas": [
+        "massa:300g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "granolado dori chocolate mesclado | massa:120g": {
+      "descricao": "Granolado Dori Chocolate Mesclado 120 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896058599930",
+      "hits": 1,
+      "aliases": [
+        "granolado dori 120g chocolate mesclado",
+        "granolado dori chocolate mesclado 120 g",
+        "granolado dori chocolate mesclado | massa:120g"
+      ],
+      "descricao_base": "granolado dori chocolate mesclado",
+      "medidas": [
+        "massa:120g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "mist p/bolo fleischmann coco | massa:390g": {
+      "descricao": "Mist P/Bolo Fleischmann Coco 390 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898331012556",
+      "hits": 1,
+      "aliases": [
+        "mist p bolo fleischmann coco 390 g",
+        "mist p bolo fleischmann coco 390g",
+        "mist p/bolo fleischmann coco | massa:390g"
+      ],
+      "descricao_base": "mist p/bolo fleischmann coco",
+      "medidas": [
+        "massa:390g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "farinha lactea coringa | massa:180g": {
+      "descricao": "Farinha Láctea Coringa 180 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896481190087",
+      "hits": 1,
+      "aliases": [
+        "farinha lactea coringa 180 g",
+        "farinha lactea coringa 180g",
+        "farinha lactea coringa | massa:180g"
+      ],
+      "descricao_base": "farinha lactea coringa",
+      "medidas": [
+        "massa:180g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "cafe coringa plus | massa:250g": {
+      "descricao": "Café Coringa Plus 250 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896481120015",
+      "hits": 1,
+      "aliases": [
+        "cafe coringa plus 250 g",
+        "cafe coringa plus 250g",
+        "cafe coringa plus | massa:250g"
+      ],
+      "descricao_base": "cafe coringa plus",
+      "medidas": [
+        "massa:250g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "aveia yoki em flocos | massa:170g": {
+      "descricao": "Aveia Yoki Em Flocos 170 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891095028344",
+      "hits": 1,
+      "aliases": [
+        "aveia yoki em flocos 170 g",
+        "aveia yoki em flocos 170g",
+        "aveia yoki em flocos | massa:170g"
+      ],
+      "descricao_base": "aveia yoki em flocos",
+      "medidas": [
+        "massa:170g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "cereal choco power ball choc/branco micro mavalerio | massa:80g": {
+      "descricao": "Cereal Choco Power Ball Choc/Branco Micro Mavalerio 80 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896072641561",
+      "hits": 1,
+      "aliases": [
+        "cereal choco power ball choc branco micro 80g mavalerio",
+        "cereal choco power ball choc branco micro mavalerio 80 g",
+        "cereal choco power ball choc/branco micro mavalerio | massa:80g"
+      ],
+      "descricao_base": "cereal choco power ball choc/branco micro mavalerio",
+      "medidas": [
+        "massa:80g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "mist p/bolo apti abacaxi ref | massa:400g": {
+      "descricao": "Mist P/Bolo Apti Abacaxi Ref 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896327501251",
+      "hits": 1,
+      "aliases": [
+        "mist p bolo apti abacaxi ref 400 g",
+        "mist p bolo apti abacaxi ref 400g",
+        "mist p/bolo apti abacaxi ref | massa:400g"
+      ],
+      "descricao_base": "mist p/bolo apti abacaxi ref",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "cafe bom jesus extraforte | massa:250g": {
+      "descricao": "Café Bom Jesus Extraforte 250 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896348301717",
+      "hits": 1,
+      "aliases": [
+        "cafe bom jesus extraforte 250 g",
+        "cafe bom jesus extraforte 250g",
+        "cafe bom jesus extraforte | massa:250g"
+      ],
+      "descricao_base": "cafe bom jesus extraforte",
+      "medidas": [
+        "massa:250g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "caldo maggi bacon | massa:57g": {
+      "descricao": "Caldo Maggi Bacon 57 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891000249932",
+      "hits": 1,
+      "aliases": [
+        "caldo maggi bacon 57 g",
+        "caldo maggi bacon 57g",
+        "caldo maggi bacon | massa:57g"
+      ],
+      "descricao_base": "caldo maggi bacon",
+      "medidas": [
+        "massa:57g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "temp marata carne | massa:60g": {
+      "descricao": "Temp Maratá Carne 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898932426554",
+      "hits": 1,
+      "aliases": [
+        "temp marata carne 60 g",
+        "temp marata carne 60g",
+        "temp marata carne | massa:60g"
+      ],
+      "descricao_base": "temp marata carne",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "temp sazon cebola e salsa | massa:60g": {
+      "descricao": "Temp Sazon Cebola e Salsa 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891132082155",
+      "hits": 1,
+      "aliases": [
+        "temp sazon cebola e salsa 60 g",
+        "temp sazon cebola e salsa 60g",
+        "temp sazon cebola e salsa | massa:60g"
+      ],
+      "descricao_base": "temp sazon cebola e salsa",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "molho tomate pomarola pizza sh | massa:300g": {
+      "descricao": "Molho Tomate Pomarola Pizza Sh 300 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896036095065",
+      "hits": 1,
+      "aliases": [
+        "molho tomate pomarola pizza sh 300 g",
+        "molho tomate pomarola pizza sh 300g",
+        "molho tomate pomarola pizza sh | massa:300g"
+      ],
+      "descricao_base": "molho tomate pomarola pizza sh",
+      "medidas": [
+        "massa:300g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "molho pr marata marguerita | massa:300g": {
+      "descricao": "Molho Pr Maratá Marguerita 300 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898286191436",
+      "hits": 1,
+      "aliases": [
+        "molho pr marata marguerita 300 g",
+        "molho pr marata marguerita 300g",
+        "molho pr marata marguerita | massa:300g"
+      ],
+      "descricao_base": "molho pr marata marguerita",
+      "medidas": [
+        "massa:300g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "temp marata feijao | massa:60g": {
+      "descricao": "Temp Maratá Feijão 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898932426523",
+      "hits": 1,
+      "aliases": [
+        "temp marata feijao 60 g",
+        "temp marata feijao 60g",
+        "temp marata feijao | massa:60g"
+      ],
+      "descricao_base": "temp marata feijao",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "extrato de tomate elefante carn pan | massa:300g": {
+      "descricao": "Extrato De Tomate Elefante Carn Pan 300 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896036001172",
+      "hits": 1,
+      "aliases": [
+        "extrato de tomate elefante carn pan 300 g",
+        "extrato de tomate elefante carn pan 300g",
+        "extrato de tomate elefante carn pan | massa:300g"
+      ],
+      "descricao_base": "extrato de tomate elefante carn pan",
+      "medidas": [
+        "massa:300g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "caldo sazon picanha na brasa | massa:32.5g": {
+      "descricao": "Caldo Sazon Picanha Na Brasa 32,5 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891132110261",
+      "hits": 1,
+      "aliases": [
+        "caldo sazon picanha na brasa 32 5 g",
+        "caldo sazon picanha na brasa 32 5g",
+        "caldo sazon picanha na brasa | massa:32.5g"
+      ],
+      "descricao_base": "caldo sazon picanha na brasa",
+      "medidas": [
+        "massa:32.5g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "mac renata gravata caseira c/ovos | massa:500g": {
+      "descricao": "Mac Renata Gravata Caseira c/ovos 500 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896022204167",
+      "hits": 1,
+      "aliases": [
+        "mac renata gravata caseira c ovos 500 g",
+        "mac renata gravata caseira c ovos 500g",
+        "mac renata gravata caseira c/ovos | massa:500g"
+      ],
+      "descricao_base": "mac renata gravata caseira c/ovos",
+      "medidas": [
+        "massa:500g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "azeitona verde marata s/caroco pt | massa:230g": {
+      "descricao": "Azeitona Verde Maratá s/caroco Pt 230 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898617580182",
+      "hits": 1,
+      "aliases": [
+        "azeitona verde marata s caroco pt 230 g",
+        "azeitona verde marata s caroco pt 230g",
+        "azeitona verde marata s/caroco pt | massa:230g"
+      ],
+      "descricao_base": "azeitona verde marata s/caroco pt",
+      "medidas": [
+        "massa:230g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "molho de salsa gota | volume:150ml": {
+      "descricao": "Molho De Salsa Gota 150 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898286190941",
+      "hits": 1,
+      "aliases": [
+        "molho de salsa gota 150 ml",
+        "molho de salsa gota 150ml",
+        "molho de salsa gota | volume:150ml"
+      ],
+      "descricao_base": "molho de salsa gota",
+      "medidas": [
+        "volume:150ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "temp receita de casa ajinomoto | massa:450g": {
+      "descricao": "Temp Receita De Casa Ajinomoto 450 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891132000012",
+      "hits": 1,
+      "aliases": [
+        "temp receita de casa ajinomoto 450 g",
+        "temp receita de casa ajinomoto 450g",
+        "temp receita de casa ajinomoto | massa:450g"
+      ],
+      "descricao_base": "temp receita de casa ajinomoto",
+      "medidas": [
+        "massa:450g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "vinagre balsamico gota pet | volume:150ml": {
+      "descricao": "Vinagre Balsâmico Gota Pet 150 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7898286191214",
+      "hits": 1,
+      "aliases": [
+        "vinagre balsamico gota pet 150 ml",
+        "vinagre balsamico gota pet 150ml",
+        "vinagre balsamico gota pet | volume:150ml"
+      ],
+      "descricao_base": "vinagre balsamico gota pet",
+      "medidas": [
+        "volume:150ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "molho agridoce kenko | volume:180ml": {
+      "descricao": "Molho Agridoce Kenko 180 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7896007865864",
+      "hits": 1,
+      "aliases": [
+        "molho agridoce kenko 180 ml",
+        "molho agridoce kenko 180ml",
+        "molho agridoce kenko | volume:180ml"
+      ],
+      "descricao_base": "molho agridoce kenko",
+      "medidas": [
+        "volume:180ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "sopao kitano galinha sh | massa:196g": {
+      "descricao": "Sopao Kitano Galinha Sh 196 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891095003884",
+      "hits": 1,
+      "aliases": [
+        "sopao kitano galinha sh 196 g",
+        "sopao kitano galinha sh 196g",
+        "sopao kitano galinha sh | massa:196g"
+      ],
+      "descricao_base": "sopao kitano galinha sh",
+      "medidas": [
+        "massa:196g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "alcaparra rivoli vd | massa:60g": {
+      "descricao": "Alcaparra Rivoli Vd 60 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896183000257",
+      "hits": 1,
+      "aliases": [
+        "alcaparra rivoli vd 60 g",
+        "alcaparra rivoli vd 60g",
+        "alcaparra rivoli vd | massa:60g"
+      ],
+      "descricao_base": "alcaparra rivoli vd",
+      "medidas": [
+        "massa:60g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-25T16:04:25"
     }
   }
 }
