@@ -32042,5 +32042,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:25:50",
+    "placa": 12,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Vinagre Balsâmico Gota Pet 150 ml",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "29/01/2027",
+        "codigo_barras": "7898286191214",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Molho Agridoce Kenko 180 ml",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7896007865864",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Sopao Kitano Galinha Sh 196 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891095003884",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Alcaparra Rivoli Vd 60 g",
+        "preco": "11,48",
+        "unidade": "Unid.",
+        "validade_oferta": "31/01/2027",
+        "codigo_barras": "7896183000257",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
