@@ -31954,5 +31954,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:22:20",
+    "placa": 10,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Extrato De Tomate Elefante Carn Pan 300 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "20/01/2027",
+        "codigo_barras": "7896036001172",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Caldo Sazon Picanha Na Brasa 32,5 g",
+        "preco": "2,48",
+        "unidade": "Unid.",
+        "validade_oferta": "20/01/2027",
+        "codigo_barras": "7891132110261",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Mac Renata Gravata Caseira c/ovos 500 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "20/01/2027",
+        "codigo_barras": "7896022204167",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Azeitona Verde Maratá s/caroco Pt 230 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7898617580182",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
