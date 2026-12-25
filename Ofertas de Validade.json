@@ -31822,5 +31822,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:17:07",
+    "placa": 7,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Café Bom Jesus Extraforte 250 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "31/01/2027",
+        "codigo_barras": "7896348301717",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Caldo Maggi Galinha Menos Sódio 57 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891000253540",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Caldo Maggi Bacon 57 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891000249932",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Caldo Maggi Carne 57 g",
+        "preco": "2,48",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891000250150",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
