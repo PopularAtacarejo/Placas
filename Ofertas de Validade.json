@@ -31602,5 +31602,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:08:53",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Leite Ninho Uht Integral Vit 1 l",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "03/01/2027",
+        "codigo_barras": "7898215157403",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Aveia Em Flocos Finos Apti 150 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "05/01/2027",
+        "codigo_barras": "7896327501879",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Mist P/Bolo Bom Leite Coco 400 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "05/01/2027",
+        "codigo_barras": "7898118392949",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Chá Leão Func Relaxa 16 g",
+        "preco": "16,98",
+        "unidade": "Unid.",
+        "validade_oferta": "10/01/2027",
+        "codigo_barras": "7891098041746",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
