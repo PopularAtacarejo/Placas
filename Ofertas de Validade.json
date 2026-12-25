@@ -31558,5 +31558,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:07:09",
+    "placa": 1,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Achoc Em Pó Nescau Sc 550 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891000338087",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Leite Ninho Uht Semidesnat A 2 Vit 1 l",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7898215157908",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Mucilon Mucininho Cereal Leite 560 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7891000470251",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Terere Tradicional Leão 500 g",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "02/01/2027",
+        "codigo_barras": "7891098042514",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
