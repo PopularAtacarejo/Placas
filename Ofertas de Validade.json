@@ -31734,5 +31734,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:13:55",
+    "placa": 5,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Granolado Dori Chocolate Mesclado 120 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "26/01/2027",
+        "codigo_barras": "7896058599930",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Mist P/Bolo Fleischmann Coco 390 g",
+        "preco": "7,98",
+        "unidade": "Unid.",
+        "validade_oferta": "26/01/2027",
+        "codigo_barras": "7898331012556",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Farinha Láctea Coringa 180 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7896481190087",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Café Coringa Plus 250 g",
+        "preco": "10,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7896481120015",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
