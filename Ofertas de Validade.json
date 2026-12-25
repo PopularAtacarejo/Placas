@@ -31998,5 +31998,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "25/12/2026",
+    "hora": "16:24:07",
+    "placa": 11,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Temp Maratá Frango 60 g",
+        "preco": "3,98",
+        "unidade": "Unid.",
+        "validade_oferta": "23/01/2027",
+        "codigo_barras": "7898932426561",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Queijo Parm Ralado Faixa Azul Vigor 50 g",
+        "preco": "8,98",
+        "unidade": "Unid.",
+        "validade_oferta": "24/01/2027",
+        "codigo_barras": "7891999960054",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Molho De Salsa Gota 150 ml",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "25/01/2027",
+        "codigo_barras": "7898286190941",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Temp Receita De Casa Ajinomoto 450 g",
+        "preco": "12,98",
+        "unidade": "Unid.",
+        "validade_oferta": "28/01/2027",
+        "codigo_barras": "7891132000012",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
