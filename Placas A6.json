@@ -67238,5 +67238,53 @@
     "produto": "Refresc. Frutybom Frut.Citri. 330ml",
     "preco": "1,55",
     "validade_oferta_ate": "27/12/2026"
+  },
+  {
+    "data": "2026-12-24",
+    "horario": "17:38:48",
+    "feito_por": "Eduarda",
+    "produto": "Linguiça Toscana Frimesa Kg",
+    "preco": "21,48",
+    "validade_oferta_ate": "27/12/2026"
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "13:47:38",
+    "feito_por": "José Lucas",
+    "produto": "Amendoim Cozido Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "14:09:40",
+    "feito_por": "José Lucas",
+    "produto": "Uva Vitoria Kg",
+    "preco": "16,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "15:32:57",
+    "feito_por": "José Lucas",
+    "produto": "Amendoim Cozido Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "15:39:26",
+    "feito_por": "José Lucas",
+    "produto": "Banana Prata Kg",
+    "preco": "5,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-26",
+    "horario": "11:02:47",
+    "feito_por": "Ana",
+    "produto": "Batata Fries Coringa Bacon 40g",
+    "preco": "2,98",
+    "validade_oferta_ate": "01/01/2027"
   }
 ]
