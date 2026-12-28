@@ -32262,5 +32262,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "28/12/2026",
+    "hora": "15:16:24",
+    "placa": 5,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Aveia Farelo Proteínas s/g 26 g",
+        "preco": "10,98",
+        "unidade": "Unid.",
+        "validade_oferta": "15/01/2027",
+        "codigo_barras": "7898568901876",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Beb Lac Piracanjuba 250 gml La Creme Leite",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "19/01/2027",
+        "codigo_barras": "7898215159742",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Shake Whey Verde Campo Chocolate 250 ml",
+        "preco": "5,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/01/2027",
+        "codigo_barras": "7898205924411",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Yopro Doce De Leite Danone Prot 15 g 250 ml",
+        "preco": "7,48",
+        "unidade": "Unid.",
+        "validade_oferta": "22/01/2027",
+        "codigo_barras": "7891025125013",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
