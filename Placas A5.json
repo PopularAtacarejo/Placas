@@ -47150,5 +47150,21 @@
     "produto": "Panetone Bello Forno 300g",
     "preco": "09,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:34:11",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo Frutas Crist.ou gotas de choc 400g",
+    "preco": "22,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:34:11",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Arcor Premium Trufa ou doce de leite 430g",
+    "preco": "30,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
