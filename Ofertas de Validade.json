@@ -32218,5 +32218,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "28/12/2026",
+    "hora": "15:14:45",
+    "placa": 4,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Barra Probiotica Wheybar Amendoin c/caramelo 38 g",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "14/01/2027",
+        "codigo_barras": "7899941202009",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Choc Barra Bold Tube Avelã 40 g",
+        "preco": "6,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7898755180367",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Choc Barra Bold Tube Pistache 40 g",
+        "preco": "11,25",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7898755180619",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Whey 100% Pure Morango Rf 900 g",
+        "preco": "49,98",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7896311761715",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
