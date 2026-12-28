@@ -47166,5 +47166,45 @@
     "produto": "Panettone Arcor Premium Trufa ou doce de leite 430g",
     "preco": "30,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:24:08",
+    "feito_por": "José Lucas",
+    "produto": "Pitaya Vermelha Kg",
+    "preco": "19,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:30:16",
+    "feito_por": "Eduarda",
+    "produto": "Suco De Uva Integral Oq 1l",
+    "preco": "17,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:37:26",
+    "feito_por": "Jeferson Santos",
+    "produto": "Acem C/ Osso Kg",
+    "preco": "27,98",
+    "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:37:26",
+    "feito_por": "Jeferson Santos",
+    "produto": "Cha De Fora Kg",
+    "preco": "41,98",
+    "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:39:44",
+    "feito_por": "Paulo",
+    "produto": "Manteiga Piracanjuba S/Sal Pote 200g",
+    "preco": "4,98",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
