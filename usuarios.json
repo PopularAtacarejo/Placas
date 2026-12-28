@@ -82,12 +82,12 @@
   {
     "usuario": "Marcos",
     "senha_hash": "pbkdf2_sha256$390000$sKdQJ-943rw1Pa0W0TpOUw$skN_l_oNqcZGKVMJpHEF4rvbCIqlxp23pEbbwi_av_o",
+    "permissoes": {},
     "nome": "Marcos",
     "perfil": "Gerador de Placas",
     "ativo": true,
-    "email": "ppularalimentos2026@gmail.com",
-    "telefone": "82991230610",
-    "permissoes": {}
+    "email": "popularalimentos2026@gmail.com",
+    "telefone": "82991230610"
   },
   {
     "usuario": "Repositor",
