@@ -32174,5 +32174,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "28/12/2026",
+    "hora": "15:13:29",
+    "placa": 3,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Sora Pronto e Saud Hamb Veg 200 g",
+        "preco": "8,29",
+        "unidade": "Unid.",
+        "validade_oferta": "07/11/2027",
+        "codigo_barras": "7898614670596",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Sora Pronto e Saud Filé Veg 200 g",
+        "preco": "8,25",
+        "unidade": "Unid.",
+        "validade_oferta": "05/01/2027",
+        "codigo_barras": "7898614670589",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Açúcar Magro Light c/stevia Rf 500 g",
+        "preco": "11,48",
+        "unidade": "Unid.",
+        "validade_oferta": "16/01/2027",
+        "codigo_barras": "7896292001473",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Barra Bold Prot Bombom Crocante 14 g 40 g",
+        "preco": "7,48",
+        "unidade": "Unid.",
+        "validade_oferta": "01/01/2027",
+        "codigo_barras": "7898755180961",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
