@@ -39150,5 +39150,45 @@
     "produto": "Cha De Fora Kg",
     "preco": "41,98",
     "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:59:13",
+    "feito_por": "Eduarda",
+    "produto": "Costela Ponta De Agulha Kg",
+    "preco": "24,48",
+    "validade_oferta_ate": "29/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:59:13",
+    "feito_por": "Eduarda",
+    "produto": "Costela Do Peito Kg",
+    "preco": "24,98",
+    "validade_oferta_ate": "29/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:59:13",
+    "feito_por": "Eduarda",
+    "produto": "Chambaril Kg",
+    "preco": "22,48",
+    "validade_oferta_ate": "29/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:59:13",
+    "feito_por": "Eduarda",
+    "produto": "Hamburguer Blend Premium Caixa",
+    "preco": "23,98",
+    "validade_oferta_ate": "29/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:59:13",
+    "feito_por": "Eduarda",
+    "produto": "Salsicha Copacol Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": "29/12/2026"
   }
 ]
