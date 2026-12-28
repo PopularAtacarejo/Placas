@@ -39134,5 +39134,21 @@
     "produto": "Suco De Uva Integral Oq 1l",
     "preco": "17,48",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:37:26",
+    "feito_por": "Jeferson Santos",
+    "produto": "Acem C/ Osso Kg",
+    "preco": "27,98",
+    "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "11:37:26",
+    "feito_por": "Jeferson Santos",
+    "produto": "Cha De Fora Kg",
+    "preco": "41,98",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
