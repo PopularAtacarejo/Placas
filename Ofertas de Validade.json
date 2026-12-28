@@ -32306,5 +32306,22 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "28/12/2026",
+    "hora": "15:16:59",
+    "placa": 6,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Esm Risque N.Metav.Cripto Rosa Bl",
+        "preco": "4,98",
+        "unidade": "Unid.",
+        "validade_oferta": "30/01/2027",
+        "codigo_barras": "7891350039788",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
