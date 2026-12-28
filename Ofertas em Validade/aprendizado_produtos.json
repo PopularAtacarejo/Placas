@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-25T16:04:25",
+  "atualizado_em": "2026-12-28T15:07:54",
   "itens": {
     "refresc frutybom frut citri 330ml 08 03 2026": {
       "descricao": "Refresc. Frutybom Frut.Citri. 330ml",
@@ -2723,7 +2723,8 @@
     "shake whey verde campo chocolate | volume:250ml": {
       "descricao": "Shake Whey Verde Campo Chocolate 250 ml",
       "unidade": "Unid.",
-      "hits": 2,
+      "codigo_barras": "7898205924411",
+      "hits": 3,
       "aliases": [
         "shake whey verde campo chocolate 250 ml",
         "shake whey verde campo chocolate 250ml",
@@ -2734,7 +2735,7 @@
         "volume:250ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-04-27T17:21:22"
+      "atualizado_em": "2026-12-28T15:07:54"
     },
     "weyfit em po parmalat chocolate | massa:450g": {
       "descricao": "Weyfit Em Pó Parmalat Chocolate 450 g",
@@ -21028,7 +21029,7 @@
       "descricao": "Óleo De Algodão Liza 900 ml",
       "unidade": "Unid.",
       "codigo_barras": "7896036099254",
-      "hits": 2,
+      "hits": 3,
       "aliases": [
         "oleo de algodao liza 900 ml",
         "oleo de algodao liza 900ml",
@@ -21039,13 +21040,13 @@
         "volume:900ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-07T16:28:31"
+      "atualizado_em": "2026-12-28T15:07:54"
     },
     "oleo liza de milho pet | volume:900ml": {
       "descricao": "Óleo Liza De Milho Pet 900 ml",
       "unidade": "Unid.",
       "codigo_barras": "7896036090619",
-      "hits": 3,
+      "hits": 4,
       "aliases": [
         "oleo liza de milho pet 900 ml",
         "oleo liza de milho pet 900ml",
@@ -21056,7 +21057,7 @@
         "volume:900ml"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-22T14:36:18"
+      "atualizado_em": "2026-12-28T15:07:54"
     },
     "cereal choco power ball choc/branco mini mavalerio | massa:80g": {
       "descricao": "Cereal Choco Power Ball Choc/Branco Mini Mavalerio 80 g",
@@ -21147,7 +21148,7 @@
       "descricao": "Sora Pronto e Saud Hamb Veg 200 g",
       "unidade": "Unid.",
       "codigo_barras": "7898614670596",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "sora pronto e saud hamb veg 200 g",
         "sora pronto e saud hamb veg 200g",
@@ -21158,7 +21159,7 @@
         "massa:200g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-10-07T16:28:31"
+      "atualizado_em": "2026-12-28T15:07:54"
     },
     "barra de proteina 3 coracoes caramelo salgado | massa:50g": {
       "descricao": "Barra De Proteína 3 corações Caramelo Salgado 50 g",
@@ -23908,7 +23909,7 @@
       "descricao": "Barra Probiotica Wheybar Amendoin c/caramelo 38 g",
       "unidade": "Unid.",
       "codigo_barras": "7899941202009",
-      "hits": 1,
+      "hits": 2,
       "aliases": [
         "barra probiotica wheybar amendoin c caramelo 38 g",
         "barra probiotica wheybar amendoin c caramelo 38g",
@@ -23919,7 +23920,7 @@
         "massa:38g"
       ],
       "confidence": 1.0,
-      "atualizado_em": "2026-12-09T14:08:23"
+      "atualizado_em": "2026-12-28T15:07:54"
     },
     "choc barra bold cookies black | massa:60g": {
       "descricao": "Choc Barra Bold Cookies Black 60 g",
@@ -25773,6 +25774,243 @@
       ],
       "confidence": 1.0,
       "atualizado_em": "2026-12-25T16:04:25"
+    },
+    "munguza bco grao ouro verde | massa:500g": {
+      "descricao": "Munguza Bco Grão Ouro Verde 500 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7897443400596",
+      "hits": 1,
+      "aliases": [
+        "munguza bco grao ouro verde 500 g",
+        "munguza bco grao ouro verde 500g",
+        "munguza bco grao ouro verde | massa:500g"
+      ],
+      "descricao_base": "munguza bco grao ouro verde",
+      "medidas": [
+        "massa:500g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "sora pronto e saud file veg | massa:200g": {
+      "descricao": "Sora Pronto e Saud Filé Veg 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898614670589",
+      "hits": 2,
+      "aliases": [
+        "sora pronto e saud file veg 200 g",
+        "sora pronto e saud file veg 200g",
+        "sora pronto e saud file veg | massa:200g"
+      ],
+      "descricao_base": "sora pronto e saud file veg",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "canjica dona clara amarela | massa:400g": {
+      "descricao": "Canjica Dona Clara Amarela 400 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896045114320",
+      "hits": 1,
+      "aliases": [
+        "canjica dona clara amarela 400 g",
+        "canjica dona clara amarela 400g",
+        "canjica dona clara amarela | massa:400g"
+      ],
+      "descricao_base": "canjica dona clara amarela",
+      "medidas": [
+        "massa:400g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "flocao recheado coringa galinha caipira | massa:200g": {
+      "descricao": "Flocao Recheado Coringa Galinha Caipira 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896481130809",
+      "hits": 1,
+      "aliases": [
+        "flocao recheado coringa galinha caipira 200 g",
+        "flocao recheado coringa galinha caipira 200g",
+        "flocao recheado coringa galinha caipira | massa:200g"
+      ],
+      "descricao_base": "flocao recheado coringa galinha caipira",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "flocao rech coringa carne de bode | massa:200g": {
+      "descricao": "Flocao Rech Coringa Carne De Bode 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896481130199",
+      "hits": 1,
+      "aliases": [
+        "flocao rech coringa carne de bode 200 g",
+        "flocao rech coringa carne de bode 200g",
+        "flocao rech coringa carne de bode | massa:200g"
+      ],
+      "descricao_base": "flocao rech coringa carne de bode",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "canjiquinha de milho yoki | massa:200g": {
+      "descricao": "Canjiquinha De Milho Yoki 200 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7891095200542",
+      "hits": 1,
+      "aliases": [
+        "canjiquinha de milho yoki 200 g",
+        "canjiquinha de milho yoki 200g",
+        "canjiquinha de milho yoki | massa:200g"
+      ],
+      "descricao_base": "canjiquinha de milho yoki",
+      "medidas": [
+        "massa:200g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "acucar magro light c/stevia rf | massa:500g": {
+      "descricao": "Açúcar Magro Light c/stevia Rf 500 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896292001473",
+      "hits": 1,
+      "aliases": [
+        "acucar magro light c stevia rf 500 g",
+        "acucar magro light c stevia rf 500g",
+        "acucar magro light c/stevia rf | massa:500g"
+      ],
+      "descricao_base": "acucar magro light c/stevia rf",
+      "medidas": [
+        "massa:500g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "barra bold prot bombom crocante | massa:14g | massa:40g": {
+      "descricao": "Barra Bold Prot Bombom Crocante 14 g 40 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898755180961",
+      "hits": 1,
+      "aliases": [
+        "barra bold 14g prot bombom crocante 40g",
+        "barra bold prot bombom crocante 14 g 40 g",
+        "barra bold prot bombom crocante | massa:14g | massa:40g"
+      ],
+      "descricao_base": "barra bold prot bombom crocante",
+      "medidas": [
+        "massa:14g",
+        "massa:40g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "choc barra bold tube avela | massa:40g": {
+      "descricao": "Choc Barra Bold Tube Avelã 40 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898755180367",
+      "hits": 1,
+      "aliases": [
+        "choc barra bold tube avela 40 g",
+        "choc barra bold tube avela 40g",
+        "choc barra bold tube avela | massa:40g"
+      ],
+      "descricao_base": "choc barra bold tube avela",
+      "medidas": [
+        "massa:40g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "choc barra bold tube pistache | massa:40g": {
+      "descricao": "Choc Barra Bold Tube Pistache 40 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898755180619",
+      "hits": 1,
+      "aliases": [
+        "choc barra bold tube pistache 40 g",
+        "choc barra bold tube pistache 40g",
+        "choc barra bold tube pistache | massa:40g"
+      ],
+      "descricao_base": "choc barra bold tube pistache",
+      "medidas": [
+        "massa:40g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "whey 100 pure morango rf | massa:900g": {
+      "descricao": "Whey 100% Pure Morango Rf 900 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7896311761715",
+      "hits": 1,
+      "aliases": [
+        "whey 100 pure morango rf 900 g",
+        "whey 100 pure morango rf 900g",
+        "whey 100 pure morango rf | massa:900g"
+      ],
+      "descricao_base": "whey 100 pure morango rf",
+      "medidas": [
+        "massa:900g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "aveia farelo proteinas s/g | massa:26g": {
+      "descricao": "Aveia Farelo Proteínas s/g 26 g",
+      "unidade": "Unid.",
+      "codigo_barras": "7898568901876",
+      "hits": 1,
+      "aliases": [
+        "aveia farelo 26g proteinas s g 26g",
+        "aveia farelo proteinas s g 26 g",
+        "aveia farelo proteinas s/g | massa:26g"
+      ],
+      "descricao_base": "aveia farelo proteinas s/g",
+      "medidas": [
+        "massa:26g"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "beb lac piracanjuba 250 gml la creme leite": {
+      "descricao": "Beb Lac Piracanjuba 250 gml La Creme Leite",
+      "unidade": "Unid.",
+      "codigo_barras": "7898215159742",
+      "hits": 1,
+      "aliases": [
+        "beb lac piracanjuba 250 gml la creme leite",
+        "beb lac piracanjuba 250gml la creme leite"
+      ],
+      "descricao_base": "beb lac piracanjuba 250 gml la creme leite",
+      "medidas": [],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
+    },
+    "yopro doce de leite danone prot | massa:15g | volume:250ml": {
+      "descricao": "Yopro Doce De Leite Danone Prot 15 g 250 ml",
+      "unidade": "Unid.",
+      "codigo_barras": "7891025125013",
+      "hits": 1,
+      "aliases": [
+        "yopro doce de leite danone 15g prot 250ml",
+        "yopro doce de leite danone prot 15 g 250 ml",
+        "yopro doce de leite danone prot | massa:15g | volume:250ml"
+      ],
+      "descricao_base": "yopro doce de leite danone prot",
+      "medidas": [
+        "massa:15g",
+        "volume:250ml"
+      ],
+      "confidence": 1.0,
+      "atualizado_em": "2026-12-28T15:07:54"
     }
   }
 }
