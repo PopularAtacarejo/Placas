@@ -32130,5 +32130,49 @@
         "usar_codigo_barras": true
       }
     ]
+  },
+  {
+    "usuario": "Jeferson",
+    "data": "28/12/2026",
+    "hora": "15:12:15",
+    "placa": 2,
+    "produtos": [
+      {
+        "posicao": "1",
+        "descricao": "Flocao Rech Coringa Carne De Bode 200 g",
+        "preco": "2,98",
+        "unidade": "Unid.",
+        "validade_oferta": "08/01/2027",
+        "codigo_barras": "7896481130199",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "2",
+        "descricao": "Óleo De Algodão Liza 900 ml",
+        "preco": "14,98",
+        "unidade": "Unid.",
+        "validade_oferta": "09/01/2027",
+        "codigo_barras": "7896036099254",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "3",
+        "descricao": "Canjiquinha De Milho Yoki 200 g",
+        "preco": "9,98",
+        "unidade": "Unid.",
+        "validade_oferta": "20/01/2027",
+        "codigo_barras": "7891095200542",
+        "usar_codigo_barras": true
+      },
+      {
+        "posicao": "4",
+        "descricao": "Óleo Liza De Milho Pet 900 ml",
+        "preco": "19,98",
+        "unidade": "Unid.",
+        "validade_oferta": "23/01/2027",
+        "codigo_barras": "7896036090619",
+        "usar_codigo_barras": true
+      }
+    ]
   }
 ]
