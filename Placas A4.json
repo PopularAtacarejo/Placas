@@ -39046,5 +39046,13 @@
     "produto": "Banana Prata Kg",
     "preco": "5,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "08:48:14",
+    "feito_por": "Jeferson Santos",
+    "produto": "Coxa De Frango a Granel Kg",
+    "preco": "12,98",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
