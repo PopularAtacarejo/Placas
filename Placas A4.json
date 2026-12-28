@@ -39190,5 +39190,13 @@
     "produto": "Salsicha Copacol Kg",
     "preco": "9,98",
     "validade_oferta_ate": "29/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "13:53:38",
+    "feito_por": "Marcos",
+    "produto": "Sidra Cereser Maca 660ml",
+    "preco": "23,98",
+    "validade_oferta_ate": ""
   }
 ]
