@@ -39070,5 +39070,53 @@
     "produto": "Bisteca Suina Cong. Kg",
     "preco": "19,48",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Marilan Festtone Frutas 400g",
+    "preco": "24,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Marilan Festtone Chocolate 400g",
+    "preco": "24,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Marilan Unicornio Choco 300g",
+    "preco": "32,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Marilan Snoopy De Choc 300g",
+    "preco": "32,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Maril Trad Cs Gotas De Chocolate 400gr",
+    "preco": "36,48",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "10:13:26",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Maril Trad Cs Frutas 400gr",
+    "preco": "36,48",
+    "validade_oferta_ate": ""
   }
 ]
