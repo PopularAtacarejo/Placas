@@ -47022,5 +47022,61 @@
     "produto": "Cerv Heineken Lt 473ml",
     "preco": "6,28",
     "validade_oferta_ate": "27/12/2026"
+  },
+  {
+    "data": "2026-12-24",
+    "horario": "17:38:48",
+    "feito_por": "Eduarda",
+    "produto": "Linguiça Toscana Frimesa Kg",
+    "preco": "21,48",
+    "validade_oferta_ate": "27/12/2026"
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "13:47:38",
+    "feito_por": "José Lucas",
+    "produto": "Amendoim Cozido Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "14:09:40",
+    "feito_por": "José Lucas",
+    "produto": "Uva Vitoria Kg",
+    "preco": "16,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "15:32:57",
+    "feito_por": "José Lucas",
+    "produto": "Amendoim Cozido Kg",
+    "preco": "29,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-25",
+    "horario": "15:39:26",
+    "feito_por": "José Lucas",
+    "produto": "Banana Prata Kg",
+    "preco": "5,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "08:48:14",
+    "feito_por": "Jeferson Santos",
+    "produto": "Coxa De Frango a Granel Kg",
+    "preco": "12,98",
+    "validade_oferta_ate": "28/12/2026"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "09:30:19",
+    "feito_por": "Eduarda",
+    "produto": "Lação Hid.Corp.Fattore 400ml diversas fragâncias",
+    "preco": "19,98",
+    "validade_oferta_ate": "28/12/2026"
   }
 ]
