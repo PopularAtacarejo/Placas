@@ -53,7 +53,7 @@
     "usuario": "Jane",
     "senha_hash": "pbkdf2_sha256$390000$YxmFHYnzcK4e_MYMPIQ0Mg$DltUzdNQ-ppAGmZPYU2F1aNEfXnaS4cjhFiQxwIjlew",
     "nome": "Jane",
-    "perfil": "Consulta",
+    "perfil": "Consulta e Impressão",
     "ativo": true,
     "email": "liderdeacouguecomdpol@gmail.com",
     "telefone": "82981427847",
