@@ -67550,5 +67550,45 @@
     "produto": "Biscoito Arcor Triunfo Tortini Trufa 90g",
     "preco": "1,98",
     "validade_oferta_ate": "26/01/2027"
+  },
+  {
+    "data": "2026-12-28",
+    "horario": "13:53:38",
+    "feito_por": "Marcos",
+    "produto": "Sidra Cereser Maca 660ml",
+    "preco": "23,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "08:35:29",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo Frutas Crist.ou gotas de choc 400g",
+    "preco": "22,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "08:38:14",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo Frutas Crist. 400g",
+    "preco": "22,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "08:39:00",
+    "feito_por": "Eduarda",
+    "produto": "Panettone Triunfo Frutas Crist. 400g",
+    "preco": "22,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "08:40:47",
+    "feito_por": "Felipe",
+    "produto": "Achoc Em Po Nescau Sc 550g",
+    "preco": "9,98",
+    "validade_oferta_ate": "01/01/2027"
   }
 ]
