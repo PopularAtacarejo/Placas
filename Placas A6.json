@@ -68046,5 +68046,29 @@
     "produto": "Leite Em Po Laserenissima Integral 700g",
     "preco": "24,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "12:02:23",
+    "feito_por": "Marcos",
+    "produto": "Cerv Skol Lt 473ml",
+    "preco": "4,89",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "13:17:45",
+    "feito_por": "Paulo",
+    "produto": "Salame Ceratti Kg",
+    "preco": "109,98",
+    "validade_oferta_ate": "05/01/2027"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "13:17:45",
+    "feito_por": "Paulo",
+    "produto": "Mortadela Fluminense Kg",
+    "preco": "12,48",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
