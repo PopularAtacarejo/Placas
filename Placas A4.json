@@ -39494,5 +39494,77 @@
     "produto": "Cerv Skol Lt 473ml",
     "preco": "4,89",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA PONTA DE AGULHA",
+    "preco": "23,48",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA DO PEITO",
+    "preco": "24,48",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "ACÉM C/OSSO",
+    "preco": "26,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA DA AGULHA",
+    "preco": "27,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "BISTECA DO CONTRA FILÉ",
+    "preco": "38,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "CONTRA FILÉ",
+    "preco": "51,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "CHÃ DE DENTRO /COXÃO MOLE",
+    "preco": "46,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "PERNIL SUÍNO",
+    "preco": "21,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "15:00:51",
+    "feito_por": "Eduarda",
+    "produto": "COSTELA SUÍNA",
+    "preco": "20,48",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
