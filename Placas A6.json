@@ -68206,5 +68206,77 @@
     "produto": "Salg Fandangos Queijo 160g",
     "preco": "9,98",
     "validade_oferta_ate": "04/01/2027"
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "16:55:28",
+    "feito_por": "Eduarda",
+    "produto": "Ovos Caipira Coopag Bandeja C/30",
+    "preco": "26,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:16:36",
+    "feito_por": "José Lucas",
+    "produto": "Abacate Kg",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:17:58",
+    "feito_por": "José Lucas",
+    "produto": "Abacate Kg",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:19:20",
+    "feito_por": "José Lucas",
+    "produto": "Abacate Kg",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:21:14",
+    "feito_por": "José Lucas",
+    "produto": "Abacate Kg",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:32:47",
+    "feito_por": "José Lucas",
+    "produto": "ABACATE",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-29",
+    "horario": "20:39:55",
+    "feito_por": "José Lucas",
+    "produto": "Abacate",
+    "preco": "11,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "10:39:30",
+    "feito_por": "José Lucas",
+    "produto": "Ovos De Codorna Dois Irmaos 30un",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "10:39:30",
+    "feito_por": "José Lucas",
+    "produto": "Ovos De Codorna Codorgomes Bdj C/30",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
