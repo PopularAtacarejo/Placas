@@ -68334,5 +68334,29 @@
     "produto": "Pao Forma Plusvita Artesano Na Chapa 500g",
     "preco": "23,48",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:25:15",
+    "feito_por": "Jeferson Santos",
+    "produto": "Pão Forma Plusvita Artesano Na Chapa 500g",
+    "preco": "4,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:25:15",
+    "feito_por": "Jeferson Santos",
+    "produto": "Beb Ice Crystal Caju Ln 275ml",
+    "preco": "4,98",
+    "validade_oferta_ate": "09/01/2027"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:25:15",
+    "feito_por": "Jeferson Santos",
+    "produto": "Leite Ferm Elege Bob Esponja Trad 160g",
+    "preco": "0,98",
+    "validade_oferta_ate": "17/01/2027"
   }
 ]
