@@ -68278,5 +68278,53 @@
     "produto": "Ovos De Codorna Codorgomes Bdj C/30",
     "preco": "9,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "10:41:49",
+    "feito_por": "José Lucas",
+    "produto": "Uva Passa S/ Semente Kg",
+    "preco": "35,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "10:48:37",
+    "feito_por": "Jeferson Santos",
+    "produto": "Sidra Cereser Maca 660ml",
+    "preco": "19,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "12:44:40",
+    "feito_por": "José Lucas",
+    "produto": "Maracuja Kg",
+    "preco": "19,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:09:44",
+    "feito_por": "Jeferson Santos",
+    "produto": "Massa Petybon P/Lasanha 500g",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:09:44",
+    "feito_por": "Jeferson Santos",
+    "produto": "Mac P/Lasanha Dona Benta C/Ovos 500g",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "15:09:44",
+    "feito_por": "Jeferson Santos",
+    "produto": "Mac Brandini Lasanha Semola Seca 500g",
+    "preco": "8,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
