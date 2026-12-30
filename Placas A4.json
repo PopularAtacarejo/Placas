@@ -39654,5 +39654,13 @@
     "produto": "Abacate",
     "preco": "11,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-30",
+    "horario": "10:39:30",
+    "feito_por": "José Lucas",
+    "produto": "Ovos De Codorna Dois Irmaos 30un",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
