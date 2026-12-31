@@ -48134,5 +48134,29 @@
     "produto": "Refri Pop Pet 2l Div. Sabores",
     "preco": "4,98",
     "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:47:29",
+    "feito_por": "Eduarda",
+    "produto": "Lasanha Bolonhesa Forno De Minas 600g",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:47:29",
+    "feito_por": "Eduarda",
+    "produto": "Lasanha Bolonhesa Maricota 500g",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:47:29",
+    "feito_por": "Eduarda",
+    "produto": "Lasanha Maricota Frango 500g",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/01/2027"
   }
 ]
