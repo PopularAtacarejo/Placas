@@ -40022,5 +40022,21 @@
     "produto": "repolho verde",
     "preco": "5,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "11:15:17",
+    "feito_por": "Eduarda",
+    "produto": "coxã duro/chã de fora",
+    "preco": "40,98",
+    "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "11:15:17",
+    "feito_por": "Eduarda",
+    "produto": "acém c/osso",
+    "preco": "26,48",
+    "validade_oferta_ate": "03/01/2027"
   }
 ]
