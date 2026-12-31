@@ -68382,5 +68382,21 @@
     "produto": "Inhame Kg",
     "preco": "15,33",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:14:55",
+    "feito_por": "Jeferson Santos",
+    "produto": "Tomate Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:14:55",
+    "feito_por": "Jeferson Santos",
+    "produto": "Maracuja Kg",
+    "preco": "7,87",
+    "validade_oferta_ate": ""
   }
 ]
