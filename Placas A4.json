@@ -39686,5 +39686,13 @@
     "produto": "Maracuja Kg",
     "preco": "19,98",
     "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "08:35:42",
+    "feito_por": "Eduarda",
+    "produto": "Bisteca Suina Cong. Kg",
+    "preco": "15,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
