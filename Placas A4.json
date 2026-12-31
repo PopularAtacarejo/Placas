@@ -39694,5 +39694,21 @@
     "produto": "Bisteca Suina Cong. Kg",
     "preco": "15,98",
     "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "09:56:27",
+    "feito_por": "Jeferson Santos",
+    "produto": "Tomate Kg",
+    "preco": "9,98",
+    "validade_oferta_ate": "31/12/2026"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "09:56:27",
+    "feito_por": "Jeferson Santos",
+    "produto": "Inhame Kg",
+    "preco": "15,33",
+    "validade_oferta_ate": ""
   }
 ]
