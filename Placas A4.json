@@ -40014,5 +40014,13 @@
     "produto": "Asa ou coxinha da asa De Frango a Granel",
     "preco": "15,98",
     "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "10:57:50",
+    "feito_por": "Eduarda",
+    "produto": "repolho verde",
+    "preco": "5,98",
+    "validade_oferta_ate": "31/12/2026"
   }
 ]
