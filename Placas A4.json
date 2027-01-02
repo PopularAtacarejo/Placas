@@ -40182,5 +40182,21 @@
     "produto": "Cerv Itaipava Lt 473ml",
     "preco": "2,98",
     "validade_oferta_ate": "02/01/2027"
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "15:09:43",
+    "feito_por": "José Lucas",
+    "produto": "Repolho Verde Kg",
+    "preco": "7,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "15:09:43",
+    "feito_por": "José Lucas",
+    "produto": "Repolho Roxo Kg",
+    "preco": "14,98",
+    "validade_oferta_ate": ""
   }
 ]
