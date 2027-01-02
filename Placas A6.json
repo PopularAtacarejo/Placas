@@ -69262,5 +69262,21 @@
     "produto": "Shampoo Joao e Maria Baby Glic 200ml",
     "preco": "11,98",
     "validade_oferta_ate": "31/01/2027"
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "11:17:03",
+    "feito_por": "Paulo",
+    "produto": "Iog Liq Ninho 3 Sabores Bdj 540g",
+    "preco": "6,98",
+    "validade_oferta_ate": "02/01/2027"
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "11:17:03",
+    "feito_por": "Paulo",
+    "produto": "Leite Ferm Elege Bob Esponja Trad 160g",
+    "preco": "0,50",
+    "validade_oferta_ate": "02/01/2027"
   }
 ]
