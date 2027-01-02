@@ -40174,5 +40174,13 @@
     "produto": "Salsicha Seara",
     "preco": "11,48",
     "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "11:44:25",
+    "feito_por": "Eduarda",
+    "produto": "Cerv Itaipava Lt 473ml",
+    "preco": "2,98",
+    "validade_oferta_ate": "02/01/2027"
   }
 ]
