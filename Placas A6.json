@@ -69214,5 +69214,53 @@
     "produto": "Sabão Barra Assim 900g - coco e neutro",
     "preco": "11,98",
     "validade_oferta_ate": "04/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "14:38:32",
+    "feito_por": "Jeferson Santos",
+    "produto": "Morango Vilifrut Bdj 200g",
+    "preco": "13,98",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "14:50:29",
+    "feito_por": "Jeferson Santos",
+    "produto": "Agua Mineral Leve 510ml",
+    "preco": "1,18",
+    "validade_oferta_ate": ""
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "15:54:47",
+    "feito_por": "Eduarda",
+    "produto": "Filezinho (sassami) Seara Bdj 1kg",
+    "preco": "21,48",
+    "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "15:54:47",
+    "feito_por": "Eduarda",
+    "produto": "Macaxeira",
+    "preco": "2,48",
+    "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2026-12-31",
+    "horario": "15:54:47",
+    "feito_por": "Eduarda",
+    "produto": "Salsicha Seara",
+    "preco": "11,48",
+    "validade_oferta_ate": "03/01/2027"
+  },
+  {
+    "data": "2027-01-02",
+    "horario": "10:07:14",
+    "feito_por": "Irineia",
+    "produto": "Shampoo Joao e Maria Baby Glic 200ml",
+    "preco": "11,98",
+    "validade_oferta_ate": "31/01/2027"
   }
 ]
